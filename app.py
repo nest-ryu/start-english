@@ -175,12 +175,13 @@ practice = ['<div style="border:1px solid #e2e8f0;border-radius:6px;padding:12px
             '<div style="font-size:1.05rem;font-weight:700;line-height:1.4;">'
             f'{html.escape(lesson["key_en"])}</div>'
             '<div style="color:#64748b;margin-top:3px;">'
-            f'{html.escape(lesson["key_ko"])}</div>'
-            '<div style="margin-top:12px;padding-top:10px;border-top:1px solid #eef2f6;">'
-            '<div style="font-size:0.7rem;letter-spacing:0.09em;color:#94a3b8;">핵심 패턴</div>'
-            '<div style="font-weight:700;margin-top:3px;">'
-            f'{html.escape(lesson["key_pattern"])}</div>'
-            '</div>']
+            f'{html.escape(lesson["key_ko"])}</div>']
+if lesson.get("key_pattern"):
+    practice.append('<div style="margin-top:12px;padding-top:10px;border-top:1px solid #eef2f6;">'
+                    '<div style="font-size:0.7rem;letter-spacing:0.09em;color:#94a3b8;">핵심 패턴</div>'
+                    '<div style="font-weight:700;margin-top:3px;">'
+                    f'{html.escape(lesson["key_pattern"])}</div>'
+                    '</div>')
 if lesson.get("similar_expressions"):
     practice.append('<div style="margin-top:12px;padding-top:10px;border-top:1px solid #eef2f6;">'
                     '<div style="font-size:0.7rem;letter-spacing:0.09em;color:#94a3b8;">비슷한 활용 표현</div>'
