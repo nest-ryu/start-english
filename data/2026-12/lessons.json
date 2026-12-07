@@ -1,0 +1,1293 @@
+{
+  "month": "2026-12",
+  "label": "2026년 12월",
+  "source_pdf": "스타트잉글리쉬_2026년12월.pdf",
+  "lesson_count": 23,
+  "days": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    30,
+    31
+  ],
+  "lessons": [
+    {
+      "month": "2026-12",
+      "day": 1,
+      "date": "12월 1일",
+      "weekday": "화요일",
+      "title": "오래 알고 지낸 사이",
+      "key_en": "We've known each other for years.",
+      "key_ko": "저희는 서로 알고 지낸 지 몇 년 됐어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "How do you two know each other?",
+          "ko": "두 분은 어떻게 알게 되셨어요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, we've known each other for years.",
+          "ko": "아, 저희는 서로 알고 지낸 지 몇 년 됐어요."
+        },
+        {
+          "speaker": "A",
+          "en": "Really? Did you go to school together?",
+          "ko": "정말요? 같이 학교에 다니셨어요?"
+        },
+        {
+          "speaker": "B",
+          "en": "No, we used to work at the same company.",
+          "ko": "아니요, 예전에 같은 회사에서 일했어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "know each other",
+          "meaning": "서로 알고 지내다"
+        },
+        {
+          "term": "for years",
+          "meaning": "여러 해 동안"
+        },
+        {
+          "term": "go to school together",
+          "meaning": "함께 학교에 다니다"
+        },
+        {
+          "term": "used to",
+          "meaning": "예전에 ~하곤 했다"
+        }
+      ],
+      "note": "현재완료 have known은 과거에 시작해 현재까지 이어지는 관계를 나타냅니다. used to는 과거의 상태나 습관을 말합니다.",
+      "page": 2,
+      "id": "2026-12-01",
+      "audio": "Se202612_01. 우리는 서로 알고 지낸 지 몇 년 됐어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 2,
+      "date": "12월 2일",
+      "weekday": "수요일",
+      "title": "가족을 닮았다고 말하기",
+      "key_en": "He takes after his father.",
+      "key_ko": "그는 아버지를 닮았어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Are these your kids? Your son looks just like your husband.",
+          "ko": "이 아이들이 자녀분들이에요? 아드님이 남편분을 꼭 닮았네요."
+        },
+        {
+          "speaker": "B",
+          "en": "Right? He takes after his father. Same eyes, same smile.",
+          "ko": "그렇죠? 아버지를 닮았어요. 눈도 똑같고 웃는 모습도 똑같아요."
+        },
+        {
+          "speaker": "A",
+          "en": "What about your daughter?",
+          "ko": "딸은 어때요?"
+        },
+        {
+          "speaker": "B",
+          "en": "I'd like to think she takes after me.",
+          "ko": "딸은 저를 닮았다고 생각하고 싶네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "take after",
+          "meaning": "~를 닮다"
+        },
+        {
+          "term": "look just like",
+          "meaning": "꼭 닮다"
+        },
+        {
+          "term": "What about ~?",
+          "meaning": "~은 어때요?"
+        },
+        {
+          "term": "I'd like to think",
+          "meaning": "~라고 생각하고 싶다"
+        }
+      ],
+      "note": "take after는 외모뿐 아니라 성격이나 행동이 가족을 닮았을 때도 쓸 수 있습니다.",
+      "page": 3,
+      "id": "2026-12-02",
+      "audio": "Se202612_02. 그는 아버지를 닮았어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 3,
+      "date": "12월 3일",
+      "weekday": "목요일",
+      "title": "가족처럼 가까운 동료",
+      "key_en": "He's like family to me.",
+      "key_ko": "그는 저에게 가족 같은 사람이에요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "You mention your coworker a lot. Are you two close?",
+          "ko": "동료분 이야기를 자주 하시네요. 두 분 친하세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yeah, he's like family to me. We've been friends since high school.",
+          "ko": "네, 저에게 가족 같은 사람이에요. 고등학교 때부터 친구였거든요."
+        },
+        {
+          "speaker": "A",
+          "en": "Oh, you two go way back.",
+          "ko": "아, 두 분 인연이 꽤 오래됐네요."
+        },
+        {
+          "speaker": "B",
+          "en": "Yeah, about 20 years now.",
+          "ko": "네, 지금 한 20년쯤 됐어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "coworker",
+          "meaning": "직장 동료"
+        },
+        {
+          "term": "be close",
+          "meaning": "친하다"
+        },
+        {
+          "term": "like family",
+          "meaning": "가족처럼"
+        },
+        {
+          "term": "since high school",
+          "meaning": "고등학교 때부터"
+        },
+        {
+          "term": "go way back",
+          "meaning": "오랫동안 알고 지내다"
+        }
+      ],
+      "note": "go way back은 두 사람이 오래전부터 알고 지냈다는 뜻의 자연스러운 구어 표현입니다.",
+      "page": 4,
+      "id": "2026-12-03",
+      "audio": "Se202612_03. 그는 저에게 가족 같은 사람이에요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 4,
+      "date": "12월 4일",
+      "weekday": "금요일",
+      "title": "가족과 함께하는 일요일 저녁",
+      "key_en": "We have dinner together every Sunday.",
+      "key_ko": "우리는 매주 일요일 함께 저녁을 먹어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Do you spend a lot of time with your family?",
+          "ko": "가족과 시간을 많이 보내시나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, we have dinner together every Sunday. My mom cooks and everyone comes over.",
+          "ko": "네, 우리는 매주 일요일에 함께 저녁을 먹어요. 엄마가 요리하시고 모두가 집에 와요."
+        },
+        {
+          "speaker": "A",
+          "en": "That sounds really nice.",
+          "ko": "정말 좋겠네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "spend time with",
+          "meaning": "~와 시간을 보내다"
+        },
+        {
+          "term": "have dinner together",
+          "meaning": "함께 저녁을 먹다"
+        },
+        {
+          "term": "every Sunday",
+          "meaning": "매주 일요일"
+        },
+        {
+          "term": "come over",
+          "meaning": "방문하다"
+        }
+      ],
+      "note": "come over는 상대방이 있는 집이나 장소로 방문한다는 뜻입니다.",
+      "page": 5,
+      "id": "2026-12-04",
+      "audio": "Se202612_04. 우리는 매주 일요일에 함께 저녁을 먹어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 7,
+      "date": "12월 7일",
+      "weekday": "월요일",
+      "title": "선물 포장 요청하기",
+      "key_en": "Do you offer gift wrapping?",
+      "key_ko": "선물 포장 서비스를 제공하시나요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, I'd like to buy this for my mom. Do you offer gift wrapping?",
+          "ko": "실례합니다. 엄마께 이걸 사 드리려고 하는데요. 선물 포장도 해주시나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, we do.",
+          "ko": "네, 해드립니다."
+        },
+        {
+          "speaker": "A",
+          "en": "That's great. Can you add a little card as well?",
+          "ko": "잘됐네요. 작은 카드도 하나 넣어주실 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Of course.",
+          "ko": "물론이죠."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "offer",
+          "meaning": "제공하다"
+        },
+        {
+          "term": "gift wrapping",
+          "meaning": "선물 포장"
+        },
+        {
+          "term": "add",
+          "meaning": "추가하다"
+        },
+        {
+          "term": "as well",
+          "meaning": "또한, ~도"
+        }
+      ],
+      "note": "Do you offer ~?는 매장에서 서비스 제공 여부를 물을 때 유용합니다.",
+      "page": 6,
+      "id": "2026-12-07",
+      "audio": "Se202612_07. 선물 포장 되나요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 8,
+      "date": "12월 8일",
+      "weekday": "화요일",
+      "title": "친구에게 줄 선물 찾기",
+      "key_en": "I'm looking for a gift for my friend.",
+      "key_ko": "친구에게 줄 선물을 찾고 있어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, I'm looking for a gift for my friend.",
+          "ko": "실례합니다. 친구에게 줄 선물을 찾고 있어요."
+        },
+        {
+          "speaker": "B",
+          "en": "What does she like?",
+          "ko": "그분은 무엇을 좋아하시나요?"
+        },
+        {
+          "speaker": "A",
+          "en": "She loves skincare and anything cozy.",
+          "ko": "그분은 스킨케어 제품과 아늑한 느낌의 물건이라면 무엇이든 좋아해요."
+        },
+        {
+          "speaker": "B",
+          "en": "We have a lovely candle and lotion set. It's very popular for gifts.",
+          "ko": "예쁜 양초와 로션 세트가 있어요. 선물용으로 아주 인기가 많습니다."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "look for",
+          "meaning": "~을 찾다"
+        },
+        {
+          "term": "skincare",
+          "meaning": "피부 관리 제품"
+        },
+        {
+          "term": "cozy",
+          "meaning": "아늑한"
+        },
+        {
+          "term": "candle",
+          "meaning": "양초"
+        },
+        {
+          "term": "lotion",
+          "meaning": "로션"
+        }
+      ],
+      "note": "anything cozy는 포근하고 편안한 느낌을 주는 물건을 폭넓게 가리킵니다.",
+      "page": 7,
+      "id": "2026-12-08",
+      "audio": "Se202612_08. 친구한테 줄 선물을 찾고 있어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 9,
+      "date": "12월 9일",
+      "weekday": "수요일",
+      "title": "선물 추천받기",
+      "key_en": "Which one would you recommend?",
+      "key_ko": "어떤 것을 추천하시겠어요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Which one would you recommend?",
+          "ko": "어떤 것을 추천하시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Is it for yourself or as a gift?",
+          "ko": "본인이 쓰실 건가요, 아니면 선물용인가요?"
+        },
+        {
+          "speaker": "A",
+          "en": "It's a gift for my colleague. She has a sweet tooth.",
+          "ko": "동료에게 줄 선물이에요. 그분은 단것을 좋아하거든요."
+        },
+        {
+          "speaker": "B",
+          "en": "Then I'd recommend this box of assorted chocolates.",
+          "ko": "그렇다면 이 모둠 초콜릿 상자를 추천해 드릴게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "recommend",
+          "meaning": "추천하다"
+        },
+        {
+          "term": "as a gift",
+          "meaning": "선물용으로"
+        },
+        {
+          "term": "colleague",
+          "meaning": "동료"
+        },
+        {
+          "term": "have a sweet tooth",
+          "meaning": "단것을 좋아하다"
+        },
+        {
+          "term": "assorted",
+          "meaning": "여러 종류가 섞인"
+        }
+      ],
+      "note": "would you recommend는 정중하게 추천을 요청하는 표현입니다.",
+      "page": 8,
+      "id": "2026-12-09",
+      "audio": "Se202612_09. 어떤 것을 추천하세요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 10,
+      "date": "12월 10일",
+      "weekday": "목요일",
+      "title": "재킷 반품하기",
+      "key_en": "I'd like to return this jacket, please.",
+      "key_ko": "이 재킷을 반품하고 싶습니다.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'd like to return this jacket, please.",
+          "ko": "이 재킷을 반품하고 싶습니다."
+        },
+        {
+          "speaker": "B",
+          "en": "Of course. Could I ask the reason for the return?",
+          "ko": "물론입니다. 반품 사유를 여쭤봐도 될까요?"
+        },
+        {
+          "speaker": "A",
+          "en": "The zipper is broken. I noticed it when I got home.",
+          "ko": "지퍼가 고장 났어요. 집에 와서야 알았어요."
+        },
+        {
+          "speaker": "B",
+          "en": "I'm sorry about that. Do you have your receipt?",
+          "ko": "죄송합니다. 영수증을 가지고 계신가요?"
+        }
+      ],
+      "expressions": [
+        {
+          "term": "return",
+          "meaning": "반품하다"
+        },
+        {
+          "term": "reason for the return",
+          "meaning": "반품 사유"
+        },
+        {
+          "term": "zipper",
+          "meaning": "지퍼"
+        },
+        {
+          "term": "notice",
+          "meaning": "알아차리다"
+        },
+        {
+          "term": "receipt",
+          "meaning": "영수증"
+        }
+      ],
+      "note": "I'd like to ~는 매장에서 요청을 정중하게 시작할 때 쓸 수 있습니다.",
+      "page": 9,
+      "id": "2026-12-10",
+      "audio": "Se202612_10. 이 재킷을 반품하고 싶어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 11,
+      "date": "12월 11일",
+      "weekday": "금요일",
+      "title": "선물로 딱 좋은 물건",
+      "key_en": "This would make a great gift.",
+      "key_ko": "이건 아주 좋은 선물이 되겠어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Can you help me find a gift for my brother?",
+          "ko": "남자 형제에게 줄 선물을 찾는 것 좀 도와주실 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure. Oh, look at this mug. This would make a great gift.",
+          "ko": "물론이죠. 어, 이 머그컵 좀 보세요. 이거 선물로 딱 좋겠어요."
+        },
+        {
+          "speaker": "A",
+          "en": "He does love his morning coffee.",
+          "ko": "그가 아침 커피를 정말 좋아하긴 해요."
+        },
+        {
+          "speaker": "B",
+          "en": "And it's a nice size. Go for it!",
+          "ko": "크기도 적당하네요. 이걸로 하세요!"
+        }
+      ],
+      "expressions": [
+        {
+          "term": "mug",
+          "meaning": "머그컵"
+        },
+        {
+          "term": "make a great gift",
+          "meaning": "훌륭한 선물이 되다"
+        },
+        {
+          "term": "morning coffee",
+          "meaning": "아침 커피"
+        },
+        {
+          "term": "Go for it!",
+          "meaning": "그걸로 하세요!"
+        }
+      ],
+      "note": "make a great gift는 어떤 물건이 선물로 적합하다는 뜻입니다. does는 love를 강조합니다.",
+      "page": 10,
+      "id": "2026-12-11",
+      "audio": "Se202612_11. 이거 선물로 딱 좋겠어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 14,
+      "date": "12월 14일",
+      "weekday": "월요일",
+      "title": "프로그램 오류 설명하기",
+      "key_en": "I'm having trouble with this program.",
+      "key_ko": "이 프로그램에 문제가 있어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Hey, I'm having trouble with this program. It keeps freezing.",
+          "ko": "저기, 이 프로그램에 문제가 있어요. 계속 멈춰요."
+        },
+        {
+          "speaker": "B",
+          "en": "Oh no. Did you try restarting it?",
+          "ko": "이런. 다시 시작해 보셨어요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Yes, but the same thing keeps happening.",
+          "ko": "네, 그런데 똑같은 일이 계속 일어나요."
+        },
+        {
+          "speaker": "B",
+          "en": "It might be a software issue.",
+          "ko": "소프트웨어 문제일 수도 있겠네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "have trouble with",
+          "meaning": "~에 문제가 있다"
+        },
+        {
+          "term": "keep -ing",
+          "meaning": "계속 ~하다"
+        },
+        {
+          "term": "freeze",
+          "meaning": "멈추다"
+        },
+        {
+          "term": "restart",
+          "meaning": "다시 시작하다"
+        },
+        {
+          "term": "software issue",
+          "meaning": "소프트웨어 문제"
+        }
+      ],
+      "note": "keep + 동명사는 같은 일이 반복되는 상황을 설명합니다.",
+      "page": 11,
+      "id": "2026-12-14",
+      "audio": "Se202612_14. 이 프로그램이 잘 안 돼요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 15,
+      "date": "12월 15일",
+      "weekday": "화요일",
+      "title": "문제가 생긴 것 같다고 말하기",
+      "key_en": "It looks like something went wrong.",
+      "key_ko": "뭔가 잘못된 것 같아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "The screen just went blank. It looks like something went wrong.",
+          "ko": "화면이 갑자기 아무것도 표시되지 않아요. 뭔가 잘못된 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "en": "Did you save your work?",
+          "ko": "작업한 내용을 저장했어요?"
+        },
+        {
+          "speaker": "A",
+          "en": "I think so, but I'm not 100% sure.",
+          "ko": "그런 것 같긴 한데, 100% 확신은 못 하겠어요."
+        },
+        {
+          "speaker": "B",
+          "en": "It must be a power issue.",
+          "ko": "전원 문제임이 틀림없어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "go blank",
+          "meaning": "화면이 아무것도 표시되지 않다"
+        },
+        {
+          "term": "go wrong",
+          "meaning": "잘못되다"
+        },
+        {
+          "term": "save your work",
+          "meaning": "작업 내용을 저장하다"
+        },
+        {
+          "term": "power issue",
+          "meaning": "전원 문제"
+        }
+      ],
+      "note": "It looks like + 문장은 상황을 보고 추측할 때 씁니다. must be는 강한 추측입니다.",
+      "page": 12,
+      "id": "2026-12-15",
+      "audio": "Se202612_15. 뭔가 잘못된 것 같아요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 16,
+      "date": "12월 16일",
+      "weekday": "수요일",
+      "title": "예약 취소 문제 해결 요청하기",
+      "key_en": "Is there anything you can do?",
+      "key_ko": "어떻게 도와주실 방법이 있을까요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I have a reservation, but the system shows it was canceled.",
+          "ko": "예약이 되어 있는데 시스템에는 취소된 것으로 나와요."
+        },
+        {
+          "speaker": "B",
+          "en": "I'm sorry to hear that.",
+          "ko": "그런 일이 있으셨다니 유감입니다."
+        },
+        {
+          "speaker": "A",
+          "en": "Is there anything you can do?",
+          "ko": "어떻게 도와주실 방법이 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "en": "I'll do my best to find you a room.",
+          "ko": "객실을 구해드릴 수 있도록 최선을 다하겠습니다."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "reservation",
+          "meaning": "예약"
+        },
+        {
+          "term": "canceled",
+          "meaning": "취소된"
+        },
+        {
+          "term": "I'm sorry to hear that",
+          "meaning": "안타깝네요"
+        },
+        {
+          "term": "do my best",
+          "meaning": "최선을 다하다"
+        },
+        {
+          "term": "room",
+          "meaning": "객실"
+        }
+      ],
+      "note": "Is there anything you can do?는 문제 해결을 위해 가능한 조치를 정중하게 물어보는 표현입니다.",
+      "page": 13,
+      "id": "2026-12-16",
+      "audio": "Se202612_16. 뭔가 방법이 있을까요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 17,
+      "date": "12월 17일",
+      "weekday": "목요일",
+      "title": "계산서 오류 지적하기",
+      "key_en": "There must be a mistake.",
+      "key_ko": "분명 실수가 있는 것 같아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "There must be a mistake on my bill. I ordered the pasta and a coffee, but it says three items.",
+          "ko": "계산서에 분명 착오가 있는 것 같아요. 파스타와 커피를 주문했는데 세 가지 항목으로 나와 있어요."
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, I'm sorry. It looks like a dessert was added by mistake.",
+          "ko": "아, 죄송합니다. 실수로 디저트가 추가된 것 같네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "There must be",
+          "meaning": "분명 ~임에 틀림없다"
+        },
+        {
+          "term": "bill",
+          "meaning": "계산서"
+        },
+        {
+          "term": "item",
+          "meaning": "항목"
+        },
+        {
+          "term": "by mistake",
+          "meaning": "실수로"
+        },
+        {
+          "term": "dessert",
+          "meaning": "디저트"
+        }
+      ],
+      "note": "There must be + 명사는 강한 추측을 나타냅니다. by mistake는 실수로라는 뜻입니다.",
+      "page": 14,
+      "id": "2026-12-17",
+      "audio": "Se202612_17. 분명 착오가 있는 것 같아요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 18,
+      "date": "12월 18일",
+      "weekday": "금요일",
+      "title": "다른 접근 방법 제안하기",
+      "key_en": "Why don't we try a different approach?",
+      "key_ko": "다른 접근 방법을 시도해 보는 건 어때요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "We've tried everything and it still doesn't work.",
+          "ko": "우리가 할 수 있는 건 다 해봤는데 여전히 작동하지 않아요."
+        },
+        {
+          "speaker": "B",
+          "en": "Why don't we try a different approach?",
+          "ko": "다른 접근 방법을 시도해 보는 건 어때요?"
+        },
+        {
+          "speaker": "A",
+          "en": "What did you have in mind?",
+          "ko": "어떤 생각을 하고 계신데요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Let's rebuild it from scratch.",
+          "ko": "처음부터 다시 만들어 봐요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "different approach",
+          "meaning": "다른 접근 방법"
+        },
+        {
+          "term": "have in mind",
+          "meaning": "생각하고 있다"
+        },
+        {
+          "term": "rebuild",
+          "meaning": "다시 만들다"
+        },
+        {
+          "term": "from scratch",
+          "meaning": "처음부터"
+        }
+      ],
+      "note": "Why don't we + 동사원형은 함께 할 일을 제안합니다. from scratch는 처음부터 새로 한다는 뜻입니다.",
+      "page": 15,
+      "id": "2026-12-18",
+      "audio": "Se202612_18. 다른 방법을 시도해 보는 건 어때요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 21,
+      "date": "12월 21일",
+      "weekday": "월요일",
+      "title": "연휴 계획 묻기",
+      "key_en": "What are your plans for the holidays?",
+      "key_ko": "연휴에 무슨 계획이 있으세요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Hey! What are your plans for the holidays?",
+          "ko": "안녕하세요! 연휴에 무슨 계획이 있으세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "We're driving up to my parents' place. What about you?",
+          "ko": "부모님 댁에 차를 타고 갈 거예요. 당신은요?"
+        },
+        {
+          "speaker": "A",
+          "en": "My family's coming over for dinner on Christmas Eve.",
+          "ko": "크리스마스이브 저녁에 가족들이 우리 집에 올 거예요."
+        },
+        {
+          "speaker": "B",
+          "en": "That sounds lovely.",
+          "ko": "정말 좋겠네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "plans for the holidays",
+          "meaning": "연휴 계획"
+        },
+        {
+          "term": "parents' place",
+          "meaning": "부모님 댁"
+        },
+        {
+          "term": "come over",
+          "meaning": "방문하다"
+        },
+        {
+          "term": "Christmas Eve",
+          "meaning": "크리스마스이브"
+        },
+        {
+          "term": "lovely",
+          "meaning": "멋진"
+        }
+      ],
+      "note": "come over는 화자의 집으로 방문한다는 뜻으로 자주 쓰입니다.",
+      "page": 16,
+      "id": "2026-12-21",
+      "audio": "Se202612_21. 연휴에 무슨 계획 있어요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 22,
+      "date": "12월 22일",
+      "weekday": "화요일",
+      "title": "모두를 저녁 식사에 초대하기",
+      "key_en": "We're having everyone over for dinner.",
+      "key_ko": "모두를 저녁 식사에 초대할 거예요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "So, what are you doing for Christmas?",
+          "ko": "크리스마스에는 뭐 하실 거예요?"
+        },
+        {
+          "speaker": "B",
+          "en": "We're having everyone over for dinner. About 20 people.",
+          "ko": "모두를 저녁 식사에 초대할 거예요. 약 20명 정도요."
+        },
+        {
+          "speaker": "A",
+          "en": "Wow, that's a big gathering.",
+          "ko": "와, 꽤 큰 모임이네요."
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, but everyone is bringing a dish.",
+          "ko": "네, 대신 모두가 음식 한 가지씩 가져오기로 했어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "have someone over",
+          "meaning": "~를 집에 초대하다"
+        },
+        {
+          "term": "gathering",
+          "meaning": "모임"
+        },
+        {
+          "term": "bring a dish",
+          "meaning": "음식을 한 가지 가져오다"
+        },
+        {
+          "term": "about",
+          "meaning": "약, 대략"
+        }
+      ],
+      "note": "have + 사람 + over는 사람을 집으로 초대한다는 표현입니다.",
+      "page": 17,
+      "id": "2026-12-22",
+      "audio": "Se202612_22. 모두 초대해서 저녁 먹을 거예요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 23,
+      "date": "12월 23일",
+      "weekday": "수요일",
+      "title": "연말은 빠르게 지나간다고 말하기",
+      "key_en": "This time of year always goes by so fast.",
+      "key_ko": "이맘때는 항상 너무 빨리 지나가요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I can't believe it's already December 23rd.",
+          "ko": "벌써 12월 23일이라니 믿기지 않아요."
+        },
+        {
+          "speaker": "B",
+          "en": "I know. This time of year always goes by so fast.",
+          "ko": "그러게요. 연말은 항상 너무 빨리 지나가요."
+        },
+        {
+          "speaker": "A",
+          "en": "I haven't even started wrapping presents yet.",
+          "ko": "저는 선물 포장조차 아직 시작하지 않았어요."
+        },
+        {
+          "speaker": "B",
+          "en": "Same here.",
+          "ko": "저도 마찬가지예요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "already",
+          "meaning": "벌써"
+        },
+        {
+          "term": "this time of year",
+          "meaning": "연중 이맘때"
+        },
+        {
+          "term": "go by",
+          "meaning": "시간이 지나가다"
+        },
+        {
+          "term": "wrap presents",
+          "meaning": "선물을 포장하다"
+        },
+        {
+          "term": "Same here",
+          "meaning": "저도요"
+        }
+      ],
+      "note": "go by는 시간이나 기간이 지나가는 것을 표현합니다. haven't started yet은 아직 시작하지 않았다는 뜻입니다.",
+      "page": 18,
+      "id": "2026-12-23",
+      "audio": "Se202612_23. 연말은 항상 너무 빨리 지나가요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 24,
+      "date": "12월 24일",
+      "weekday": "목요일",
+      "title": "연말 인사 전하기",
+      "key_en": "Happy holidays to you and your family.",
+      "key_ko": "가족과 함께 행복한 연말 보내세요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Happy holidays to you and your family.",
+          "ko": "가족과 함께 행복한 연말 보내세요."
+        },
+        {
+          "speaker": "B",
+          "en": "Thank you so much. Same to you and yours.",
+          "ko": "정말 감사합니다. 당신과 가족분들도 행복한 연말 보내세요."
+        },
+        {
+          "speaker": "A",
+          "en": "Any special plans? Are you heading home?",
+          "ko": "특별한 계획 있으세요? 집으로 돌아가시는 건가요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, I'm flying back tomorrow morning.",
+          "ko": "네, 내일 아침 비행기로 돌아가요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "Happy holidays",
+          "meaning": "즐거운 연말연시 보내세요"
+        },
+        {
+          "term": "Same to you",
+          "meaning": "당신도요"
+        },
+        {
+          "term": "yours",
+          "meaning": "당신의 가족들"
+        },
+        {
+          "term": "head home",
+          "meaning": "집으로 향하다"
+        },
+        {
+          "term": "fly back",
+          "meaning": "비행기로 돌아가다"
+        }
+      ],
+      "note": "Same to you and yours는 상대방과 그 가족에게도 같은 인사를 전하는 표현입니다.",
+      "page": 19,
+      "id": "2026-12-24",
+      "audio": "Se202612_24. 가족과 행복한 연말 보내세요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 25,
+      "date": "12월 25일",
+      "weekday": "금요일",
+      "title": "가족이 함께 모인 기쁨 표현하기",
+      "key_en": "It's so good to have everyone together.",
+      "key_ko": "모두 함께 모이니 정말 좋아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Merry Christmas! It's so good to have everyone together.",
+          "ko": "메리 크리스마스! 모두 함께 모이니 정말 좋아요."
+        },
+        {
+          "speaker": "B",
+          "en": "Merry Christmas, Grandma! You look wonderful.",
+          "ko": "메리 크리스마스, 할머니! 정말 멋져 보이세요."
+        },
+        {
+          "speaker": "A",
+          "en": "Thank you, dear. I've been looking forward to this all month.",
+          "ko": "고맙다, 얘야. 한 달 내내 이날을 기다렸단다."
+        },
+        {
+          "speaker": "B",
+          "en": "We all have.",
+          "ko": "우리 모두 그랬어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "Merry Christmas",
+          "meaning": "메리 크리스마스"
+        },
+        {
+          "term": "together",
+          "meaning": "함께"
+        },
+        {
+          "term": "wonderful",
+          "meaning": "멋진"
+        },
+        {
+          "term": "dear",
+          "meaning": "얘야"
+        },
+        {
+          "term": "look forward to",
+          "meaning": "~을 고대하다"
+        }
+      ],
+      "note": "look forward to 뒤에는 명사나 동명사(-ing)가 옵니다.",
+      "page": 20,
+      "id": "2026-12-25",
+      "audio": "Se202612_25. 다 같이 모이니 정말 좋아요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 28,
+      "date": "12월 28일",
+      "weekday": "월요일",
+      "title": "목적지까지 걸리는 시간 묻기",
+      "key_en": "How long does it take to get there?",
+      "key_ko": "거기까지 가는 데 얼마나 걸리나요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "How long does it take to get there?",
+          "ko": "거기까지 가는 데 얼마나 걸리나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "About 30 minutes by subway. By taxi, it'll take 45 if there's traffic.",
+          "ko": "지하철로 약 30분 걸려요. 택시는 차가 막히면 45분 걸릴 거예요."
+        },
+        {
+          "speaker": "A",
+          "en": "Let's take the subway then. It's more reliable.",
+          "ko": "그럼 지하철을 타죠. 그게 더 믿을 만하니까요."
+        },
+        {
+          "speaker": "B",
+          "en": "Good idea.",
+          "ko": "좋은 생각이에요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "How long does it take?",
+          "meaning": "얼마나 걸리나요?"
+        },
+        {
+          "term": "by subway",
+          "meaning": "지하철로"
+        },
+        {
+          "term": "by taxi",
+          "meaning": "택시로"
+        },
+        {
+          "term": "traffic",
+          "meaning": "교통 체증"
+        },
+        {
+          "term": "reliable",
+          "meaning": "믿을 만한"
+        }
+      ],
+      "note": "It takes + 시간 + to 동사원형은 어떤 일을 하는 데 걸리는 시간을 말합니다.",
+      "page": 21,
+      "id": "2026-12-28",
+      "audio": "Se202612_28. 거기까지 가는 데 얼마나 걸려요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 29,
+      "date": "12월 29일",
+      "weekday": "화요일",
+      "title": "역으로 가는 길 묻기",
+      "key_en": "Excuse me, which way is the station?",
+      "key_ko": "실례합니다, 역은 어느 쪽인가요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, which way is the station?",
+          "ko": "실례합니다, 역은 어느 쪽인가요?"
+        },
+        {
+          "speaker": "B",
+          "en": "The station? It's about a 10-minute walk from here.",
+          "ko": "역이요? 여기서 걸어서 약 10분 거리예요."
+        },
+        {
+          "speaker": "A",
+          "en": "Could you point me in the right direction?",
+          "ko": "어느 방향으로 가야 하는지 알려주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sure. Go straight down this road.",
+          "ko": "물론이죠. 이 길을 따라 쭉 직진하세요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "which way",
+          "meaning": "어느 방향"
+        },
+        {
+          "term": "a 10-minute walk",
+          "meaning": "걸어서 10분 거리"
+        },
+        {
+          "term": "point me in the right direction",
+          "meaning": "올바른 방향을 알려주다"
+        },
+        {
+          "term": "go straight",
+          "meaning": "직진하다"
+        }
+      ],
+      "note": "Could you ~?는 정중한 요청입니다. a 10-minute walk처럼 시간+명사로 이동 거리를 표현할 수 있습니다.",
+      "page": 22,
+      "id": "2026-12-29",
+      "audio": "Se202612_29. 실례합니다, 역이 어느 방향이에요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 30,
+      "date": "12월 30일",
+      "weekday": "수요일",
+      "title": "버스 정류장 확인하기",
+      "key_en": "Does this bus stop at City Hall?",
+      "key_ko": "이 버스는 시청에 정차하나요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Excuse me, does this bus stop at City Hall?",
+          "ko": "실례합니다, 이 버스가 시청에 정차하나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, it does.",
+          "ko": "네, 정차합니다."
+        },
+        {
+          "speaker": "A",
+          "en": "How many stops away is it?",
+          "ko": "몇 정거장 남았나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "About six stops. I'll let you know when we get close.",
+          "ko": "여섯 정거장쯤 남았어요. 가까워지면 알려드릴게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "stop at",
+          "meaning": "~에 정차하다"
+        },
+        {
+          "term": "City Hall",
+          "meaning": "시청"
+        },
+        {
+          "term": "How many stops away?",
+          "meaning": "몇 정거장 남았나요?"
+        },
+        {
+          "term": "let you know",
+          "meaning": "알려주다"
+        },
+        {
+          "term": "get close",
+          "meaning": "가까워지다"
+        }
+      ],
+      "note": "Does this bus ~?는 버스 노선이나 정차 여부를 확인할 때 쓸 수 있습니다.",
+      "page": 23,
+      "id": "2026-12-30",
+      "audio": "Se202612_30. 이 버스가 시청에 서요.mp3"
+    },
+    {
+      "month": "2026-12",
+      "day": 31,
+      "date": "12월 31일",
+      "weekday": "목요일",
+      "title": "왕복 승차권 구매하기",
+      "key_en": "Can I get a round-trip ticket?",
+      "key_ko": "왕복표를 살 수 있을까요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Can I get a round-trip ticket to Busan?",
+          "ko": "부산행 왕복표를 살 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Which date would you like to return?",
+          "ko": "돌아오시는 날짜는 언제로 하시겠어요?"
+        },
+        {
+          "speaker": "A",
+          "en": "The 3rd of January if possible. Do you have morning trains?",
+          "ko": "가능하다면 1월 3일로 할게요. 아침 열차가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Yes, there's one at 8:15.",
+          "ko": "네, 8시 15분 열차가 있습니다."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "round-trip ticket",
+          "meaning": "왕복 승차권"
+        },
+        {
+          "term": "return",
+          "meaning": "돌아오다"
+        },
+        {
+          "term": "if possible",
+          "meaning": "가능하다면"
+        },
+        {
+          "term": "morning train",
+          "meaning": "아침 열차"
+        },
+        {
+          "term": "at 8:15",
+          "meaning": "8시 15분에"
+        }
+      ],
+      "note": "round-trip은 왕복, one-way는 편도입니다. Which date would you like to return?는 귀환 날짜를 묻는 표현입니다.",
+      "page": 24,
+      "id": "2026-12-31",
+      "audio": "Se202612_31. 왕복표를 살 수 있을까요.mp3"
+    }
+  ]
+}

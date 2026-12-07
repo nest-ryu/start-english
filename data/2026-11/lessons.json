@@ -1,0 +1,1337 @@
+{
+  "month": "2026-11",
+  "label": "2026년 11월",
+  "source_pdf": "스타트잉글리쉬_2026년11월.pdf",
+  "lesson_count": 21,
+  "days": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    30
+  ],
+  "lessons": [
+    {
+      "month": "2026-11",
+      "day": 2,
+      "date": "11월 2일",
+      "weekday": "월요일",
+      "title": "저녁 약속 정하기",
+      "key_en": "How about we go somewhere hip?",
+      "key_ko": "어딘가 요즘 뜨는 곳에 가는 건 어때요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Hey, are you free this evening?",
+          "ko": "오늘 저녁에 시간 괜찮으세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "This evening? I'm free on Sunday evening.",
+          "ko": "오늘 저녁이요? 저는 일요일 저녁에 시간이 있어요."
+        },
+        {
+          "speaker": "A",
+          "en": "Sunday works for me. How about we go somewhere hip?",
+          "ko": "일요일은 저는 괜찮아요. 요즘 뜨는 곳에 가는 건 어때요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Sounds like a plan.",
+          "ko": "좋은 생각이에요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "be free",
+          "meaning": "시간이 있다"
+        },
+        {
+          "term": "this evening",
+          "meaning": "오늘 저녁"
+        },
+        {
+          "term": "work for me",
+          "meaning": "나에게 괜찮다, 일정이 맞다"
+        },
+        {
+          "term": "somewhere hip",
+          "meaning": "유행하는 곳, 세련된 장소"
+        },
+        {
+          "term": "Sounds like a plan",
+          "meaning": "좋은 생각이에요, 그렇게 해요"
+        }
+      ],
+      "note": "somewhere + 형용사: 어딘가 ~한 곳. 예: Let's go somewhere quiet. (조용한 곳에 가요.)",
+      "page": 2,
+      "id": "2026-11-02",
+      "audio": "Se202611_02. 오늘 저녁에 시간 있어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 3,
+      "date": "11월 3일",
+      "weekday": "화요일",
+      "title": "퇴근 후 커피 모임 초대하기",
+      "key_en": "I'd love to join.",
+      "key_ko": "저도 함께하고 싶어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Hey, we're going to grab coffee after work. Would you like to join us?",
+          "ko": "퇴근 후에 커피 마시러 갈 건데, 함께하실래요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Oh, that sounds nice. Is it just the two of you?",
+          "ko": "오, 좋네요. 두 분만 가시는 건가요?"
+        },
+        {
+          "speaker": "A",
+          "en": "No, there are about four of us.",
+          "ko": "아니요, 저희 포함해서 네 명 정도예요."
+        },
+        {
+          "speaker": "B",
+          "en": "I'd love to join.",
+          "ko": "저도 함께하고 싶어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "grab coffee",
+          "meaning": "커피를 마시다"
+        },
+        {
+          "term": "after work",
+          "meaning": "퇴근 후에"
+        },
+        {
+          "term": "Would you like to ~?",
+          "meaning": "~하시겠어요?"
+        },
+        {
+          "term": "join us",
+          "meaning": "우리와 함께하다"
+        },
+        {
+          "term": "about four of us",
+          "meaning": "우리 약 네 명"
+        }
+      ],
+      "note": "Would you like to + 동사원형은 정중한 초대·제안입니다. join은 모임이나 활동에 합류할 때 씁니다.",
+      "page": 3,
+      "id": "2026-11-03",
+      "audio": "Se202611_03. 같이 하실래요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 4,
+      "date": "11월 4일",
+      "weekday": "수요일",
+      "title": "커피 약속 시간 정하기",
+      "key_en": "Wednesday is perfect.",
+      "key_ko": "수요일이 딱 좋아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "How about meeting for coffee?",
+          "ko": "커피 마시며 만나는 건 어때요?"
+        },
+        {
+          "speaker": "B",
+          "en": "I'd love that. I'm free on Wednesday afternoon.",
+          "ko": "정말 좋아요. 수요일 오후에 시간이 있어요."
+        },
+        {
+          "speaker": "A",
+          "en": "Wednesday is perfect. How about 3 o'clock?",
+          "ko": "수요일이 딱 좋네요. 3시는 어때요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Three sounds good. I'll see you then.",
+          "ko": "3시 좋아요. 그때 뵐게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "How about ~ing?",
+          "meaning": "~하는 건 어때요?"
+        },
+        {
+          "term": "meet for coffee",
+          "meaning": "커피 마시며 만나다"
+        },
+        {
+          "term": "I'd love that",
+          "meaning": "정말 좋아요"
+        },
+        {
+          "term": "be free",
+          "meaning": "시간이 비다"
+        },
+        {
+          "term": "I'll see you then",
+          "meaning": "그때 뵐게요"
+        }
+      ],
+      "note": "How about + 동명사(-ing)는 제안할 때 자주 쓰입니다. 시간 제안에는 How about 3 o'clock?처럼 말합니다.",
+      "page": 4,
+      "id": "2026-11-04",
+      "audio": "Se202611_04. 커피 한잔할까요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 5,
+      "date": "11월 5일",
+      "weekday": "목요일",
+      "title": "모임 초대를 정중히 거절하기",
+      "key_en": "I'm afraid I can't make it.",
+      "key_ko": "죄송하지만 참석하기 어려울 것 같아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'm afraid I can't make it.",
+          "ko": "죄송하지만 참석하기 어려울 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "en": "Hey, I'm having a small get-together on Saturday.",
+          "ko": "토요일에 작은 모임을 열 거예요."
+        },
+        {
+          "speaker": "A",
+          "en": "Oh, I'd love to go, but I'm afraid I can't make it.",
+          "ko": "아, 정말 가고 싶지만 참석하기 어려울 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "en": "That's a shame. Maybe next time.",
+          "ko": "아쉽네요. 다음 기회에요."
+        },
+        {
+          "speaker": "A",
+          "en": "Definitely. I'm sorry to miss it.",
+          "ko": "물론이죠. 참석하지 못해 아쉬워요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "I'm afraid ~",
+          "meaning": "유감이지만 ~"
+        },
+        {
+          "term": "can't make it",
+          "meaning": "참석할 수 없다"
+        },
+        {
+          "term": "get-together",
+          "meaning": "소규모 모임"
+        },
+        {
+          "term": "That's a shame",
+          "meaning": "아쉽네요"
+        },
+        {
+          "term": "miss it",
+          "meaning": "그것을 놓치다, 참석하지 못하다"
+        }
+      ],
+      "note": "I'm afraid는 좋지 않은 소식을 부드럽게 전하는 표현입니다. can't make it은 약속·행사에 참석하지 못한다는 뜻입니다.",
+      "page": 5,
+      "id": "2026-11-05",
+      "audio": "Se202611_05. 못 갈 것 같아요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 6,
+      "date": "11월 6일",
+      "weekday": "금요일",
+      "title": "참석 여부를 나중에 알려주기",
+      "key_en": "I'll check my schedule and let you know.",
+      "key_ko": "일정을 확인하고 알려드릴게요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'll check my schedule and let you know.",
+          "ko": "일정을 확인하고 알려드릴게요."
+        },
+        {
+          "speaker": "B",
+          "en": "Hey, we're having a team dinner on Friday. Would you like to come?",
+          "ko": "금요일에 팀 회식이 있는데 오실래요?"
+        },
+        {
+          "speaker": "A",
+          "en": "I'll check my schedule and let you know.",
+          "ko": "일정을 확인하고 알려드릴게요."
+        },
+        {
+          "speaker": "B",
+          "en": "Just let me know by Wednesday.",
+          "ko": "수요일까지 알려주세요."
+        },
+        {
+          "speaker": "A",
+          "en": "I'll get back to you tomorrow.",
+          "ko": "내일 다시 연락드릴게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "check my schedule",
+          "meaning": "일정을 확인하다"
+        },
+        {
+          "term": "let you know",
+          "meaning": "알려주다"
+        },
+        {
+          "term": "team dinner",
+          "meaning": "팀 회식"
+        },
+        {
+          "term": "by Wednesday",
+          "meaning": "수요일까지"
+        },
+        {
+          "term": "get back to you",
+          "meaning": "나중에 다시 연락하다"
+        }
+      ],
+      "note": "by + 시점은 그 시점까지 완료한다는 뜻입니다. get back to you는 답을 확인한 뒤 다시 연락하겠다는 표현입니다.",
+      "page": 6,
+      "id": "2026-11-06",
+      "audio": "Se202611_06. 일정을 확인해 보고 알려 드릴게요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 9,
+      "date": "11월 9일",
+      "weekday": "월요일",
+      "title": "발표를 앞두고 긴장된 마음 표현하기",
+      "key_en": "I'm a little nervous.",
+      "key_ko": "조금 긴장돼요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'm a little nervous.",
+          "ko": "조금 긴장돼요."
+        },
+        {
+          "speaker": "B",
+          "en": "Hey, you seem a bit quiet today.",
+          "ko": "오늘 조금 조용해 보이네요."
+        },
+        {
+          "speaker": "A",
+          "en": "I'm a little nervous. I have a presentation in an hour. I prepared a lot, but still...",
+          "ko": "조금 긴장돼요. 한 시간 후에 발표가 있어요. 많이 준비했지만 그래도..."
+        },
+        {
+          "speaker": "B",
+          "en": "You'll do great. Just take a deep breath and be yourself.",
+          "ko": "잘하실 거예요. 심호흡하고 평소의 자신답게 하세요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "nervous",
+          "meaning": "긴장한"
+        },
+        {
+          "term": "seem quiet",
+          "meaning": "조용해 보이다"
+        },
+        {
+          "term": "presentation",
+          "meaning": "발표"
+        },
+        {
+          "term": "in an hour",
+          "meaning": "한 시간 후에"
+        },
+        {
+          "term": "take a deep breath",
+          "meaning": "심호흡하다"
+        },
+        {
+          "term": "be yourself",
+          "meaning": "평소의 자신답게 행동하다"
+        }
+      ],
+      "note": "You'll do great은 상대방을 격려하는 말입니다. take a deep breath는 긴장을 풀 때 쓰는 표현입니다.",
+      "page": 7,
+      "id": "2026-11-09",
+      "audio": "Se202611_09. 좀 긴장돼요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 10,
+      "date": "11월 10일",
+      "weekday": "화요일",
+      "title": "기쁜 소식 전하기",
+      "key_en": "I couldn't be happier.",
+      "key_ko": "정말 더할 나위 없이 행복해요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I couldn't be happier.",
+          "ko": "정말 더할 나위 없이 행복해요."
+        },
+        {
+          "speaker": "B",
+          "en": "I got accepted to the graduate program.",
+          "ko": "대학원 과정에 합격했어요."
+        },
+        {
+          "speaker": "A",
+          "en": "No way! That's incredible!",
+          "ko": "정말요! 대단해요!"
+        },
+        {
+          "speaker": "B",
+          "en": "I couldn't be happier. I still can't believe it's real.",
+          "ko": "번역 확인 필요"
+        },
+        {
+          "speaker": "A",
+          "en": "You deserve it.",
+          "ko": "그럴 자격이 충분하세요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "get accepted to",
+          "meaning": "~에 합격하다"
+        },
+        {
+          "term": "graduate program",
+          "meaning": "대학원 과정"
+        },
+        {
+          "term": "No way!",
+          "meaning": "정말요? 말도 안 돼요!"
+        },
+        {
+          "term": "incredible",
+          "meaning": "믿기 어려울 만큼 대단한"
+        },
+        {
+          "term": "deserve it",
+          "meaning": "그럴 자격이 있다"
+        }
+      ],
+      "note": "couldn't be + 비교급은 현재 상태보다 더 ~할 수 없다는 뜻으로, 매우 강한 감정을 나타냅니다.",
+      "page": 8,
+      "id": "2026-11-10",
+      "audio": "Se202611_10. 이보다 더 행복할 수 없어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 11,
+      "date": "11월 11일",
+      "weekday": "수요일",
+      "title": "기대했던 영화에 실망하기",
+      "key_en": "I had high hopes for this movie.",
+      "key_ko": "이 영화에 큰 기대를 했어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I had high hopes for this movie.",
+          "ko": "이 영화에 큰 기대를 했어요."
+        },
+        {
+          "speaker": "B",
+          "en": "How was the movie?",
+          "ko": "영화 어땠어요?"
+        },
+        {
+          "speaker": "A",
+          "en": "I had high hopes for this movie, but it was really bad.",
+          "ko": "이 영화에 큰 기대를 했는데 정말 별로였어요."
+        },
+        {
+          "speaker": "B",
+          "en": "Really? I heard the trailer was amazing.",
+          "ko": "정말요? 예고편은 정말 멋지다고 들었는데요."
+        },
+        {
+          "speaker": "A",
+          "en": "The trailer was great, but the story didn't deliver.",
+          "ko": "예고편은 좋았지만 줄거리는 기대에 미치지 못했어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "have high hopes for",
+          "meaning": "~에 큰 기대를 하다"
+        },
+        {
+          "term": "trailer",
+          "meaning": "예고편"
+        },
+        {
+          "term": "amazing",
+          "meaning": "놀라운, 훌륭한"
+        },
+        {
+          "term": "deliver",
+          "meaning": "기대에 부응하다"
+        },
+        {
+          "term": "story",
+          "meaning": "이야기, 줄거리"
+        }
+      ],
+      "note": "didn't deliver는 기대했던 만큼 좋은 결과를 보여주지 못했다는 구어 표현입니다.",
+      "page": 9,
+      "id": "2026-11-11",
+      "audio": "Se202611_11. 이 영화 많이 기대했는데요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 12,
+      "date": "11월 12일",
+      "weekday": "목요일",
+      "title": "힘들었을 상황에 공감하기",
+      "key_en": "That must have been tough.",
+      "key_ko": "정말 힘드셨겠어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "That must have been tough.",
+          "ko": "정말 힘드셨겠어요."
+        },
+        {
+          "speaker": "B",
+          "en": "I just got back from a really long business trip.",
+          "ko": "아주 긴 출장에서 막 돌아왔어요."
+        },
+        {
+          "speaker": "A",
+          "en": "That must have been tough.",
+          "ko": "정말 힘드셨겠어요."
+        },
+        {
+          "speaker": "B",
+          "en": "I missed my family so much.",
+          "ko": "가족이 정말 많이 보고 싶었어요."
+        },
+        {
+          "speaker": "A",
+          "en": "I can imagine. Well, you're home now.",
+          "ko": "그럴 것 같아요. 그래도 이제 집에 오셨네요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "must have been",
+          "meaning": "분명 ~했을 것이다"
+        },
+        {
+          "term": "tough",
+          "meaning": "힘든, 고된"
+        },
+        {
+          "term": "get back from",
+          "meaning": "~에서 돌아오다"
+        },
+        {
+          "term": "business trip",
+          "meaning": "출장"
+        },
+        {
+          "term": "I can imagine",
+          "meaning": "충분히 이해해요, 상상이 가요"
+        }
+      ],
+      "note": "must have + 과거분사는 과거 상황에 대한 강한 추측·공감을 나타냅니다.",
+      "page": 10,
+      "id": "2026-11-12",
+      "audio": "Se202611_12. 정말 힘들었겠어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 13,
+      "date": "11월 13일",
+      "weekday": "금요일",
+      "title": "운동하고 싶은 기분 표현하기",
+      "key_en": "I'm in the mood to exercise.",
+      "key_ko": "운동하고 싶은 기분이에요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'm in the mood to exercise.",
+          "ko": "운동하고 싶은 기분이에요."
+        },
+        {
+          "speaker": "B",
+          "en": "What do you want to do after work?",
+          "ko": "퇴근 후에 뭐 하고 싶으세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "I'm in the mood to exercise.",
+          "ko": "운동하고 싶은 기분이에요."
+        },
+        {
+          "speaker": "B",
+          "en": "How about going for a run?",
+          "ko": "달리러 가는 건 어때요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Sounds good. Let's head out to the park.",
+          "ko": "좋아요. 공원으로 나가요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "be in the mood to",
+          "meaning": "~하고 싶은 기분이다"
+        },
+        {
+          "term": "exercise",
+          "meaning": "운동하다"
+        },
+        {
+          "term": "go for a run",
+          "meaning": "달리러 가다"
+        },
+        {
+          "term": "Sounds good",
+          "meaning": "좋아요"
+        },
+        {
+          "term": "head out",
+          "meaning": "나서다, 출발하다"
+        }
+      ],
+      "note": "be in the mood to + 동사원형은 어떤 일을 하고 싶은 기분임을 나타냅니다. be in the mood for + 명사도 가능합니다.",
+      "page": 11,
+      "id": "2026-11-13",
+      "audio": "Se202611_13. 운동하고 싶은 기분이에요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 16,
+      "date": "11월 16일",
+      "weekday": "월요일",
+      "title": "나중에 다시 전화하기",
+      "key_en": "Can I call you back later?",
+      "key_ko": "나중에 다시 전화드려도 될까요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Can I call you back later?",
+          "ko": "나중에 다시 전화드려도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Hey, are you free to talk right now?",
+          "ko": "지금 통화할 시간 괜찮으세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "I'm actually in the middle of something. Can I call you back later?",
+          "ko": "사실 지금 한창 하던 일이 있어요. 나중에 다시 전화드려도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Of course. No rush.",
+          "ko": "물론이죠. 급할 것 없어요."
+        },
+        {
+          "speaker": "A",
+          "en": "I'll be done in about an hour. I'll call you then.",
+          "ko": "한 시간 정도면 끝날 거예요. 그때 전화드릴게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "call you back",
+          "meaning": "다시 전화하다"
+        },
+        {
+          "term": "be free to talk",
+          "meaning": "통화할 시간이 있다"
+        },
+        {
+          "term": "in the middle of something",
+          "meaning": "한창 무언가를 하는 중인"
+        },
+        {
+          "term": "No rush",
+          "meaning": "급할 것 없어요"
+        },
+        {
+          "term": "be done",
+          "meaning": "끝나다"
+        }
+      ],
+      "note": "in the middle of + 명사/동명사는 어떤 일을 하는 도중임을 나타냅니다.",
+      "page": 12,
+      "id": "2026-11-16",
+      "audio": "Se202611_16. 나중에 다시 전화해도 될까요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 17,
+      "date": "11월 17일",
+      "weekday": "화요일",
+      "title": "천천히 말해 달라고 부탁하기",
+      "key_en": "Could you speak more slowly?",
+      "key_ko": "좀 더 천천히 말씀해 주시겠어요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Could you speak more slowly?",
+          "ko": "좀 더 천천히 말씀해 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "en": "How can I assist you today?",
+          "ko": "오늘 무엇을 도와드릴까요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Hi, I'm calling about my order. Could you speak more slowly? My English isn't perfect.",
+          "ko": "안녕하세요, 제 주문 건으로 전화드렸어요. 좀 더 천천히 말씀해 주시겠어요? 제 영어가 완벽하지 않아서요."
+        },
+        {
+          "speaker": "B",
+          "en": "Of course. Take your time. What's your order number?",
+          "ko": "물론이죠. 천천히 하세요. 주문 번호가 어떻게 되시나요?"
+        },
+        {
+          "speaker": "A",
+          "en": "It's 4782.",
+          "ko": "4782번입니다."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "speak slowly",
+          "meaning": "천천히 말하다"
+        },
+        {
+          "term": "assist",
+          "meaning": "돕다, 응대하다"
+        },
+        {
+          "term": "call about",
+          "meaning": "~에 관해 전화하다"
+        },
+        {
+          "term": "order",
+          "meaning": "주문"
+        },
+        {
+          "term": "Take your time",
+          "meaning": "천천히 하세요, 서두르지 마세요"
+        },
+        {
+          "term": "order number",
+          "meaning": "주문 번호"
+        }
+      ],
+      "note": "Could you ~?는 정중한 부탁입니다. more slowly는 slowly의 비교급 표현입니다.",
+      "page": 13,
+      "id": "2026-11-17",
+      "audio": "Se202611_17. 좀 더 천천히 말씀해 주실 수 있어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 18,
+      "date": "11월 18일",
+      "weekday": "수요일",
+      "title": "회의 후 메시지 보내기",
+      "key_en": "I'll send you a message.",
+      "key_ko": "메시지를 보내드릴게요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'll send you a message.",
+          "ko": "메시지를 보내드릴게요."
+        },
+        {
+          "speaker": "B",
+          "en": "Hi, are you busy right now?",
+          "ko": "지금 바쁘세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Kind of. I'm about to go into a meeting. Can I help you with something?",
+          "ko": "조금요. 막 회의에 들어가려던 참이에요. 무슨 일로 그러세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "It's about the project timeline. I have a few questions.",
+          "ko": "프로젝트 일정에 관한 거예요. 질문이 몇 가지 있어요."
+        },
+        {
+          "speaker": "A",
+          "en": "I see. I'll send you a message after the meeting.",
+          "ko": "알겠습니다. 회의 후에 메시지를 보내드릴게요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "Kind of",
+          "meaning": "약간, 어느 정도"
+        },
+        {
+          "term": "be about to",
+          "meaning": "막 ~하려고 하다"
+        },
+        {
+          "term": "go into a meeting",
+          "meaning": "회의에 들어가다"
+        },
+        {
+          "term": "project timeline",
+          "meaning": "프로젝트 일정"
+        },
+        {
+          "term": "a few questions",
+          "meaning": "몇 가지 질문"
+        },
+        {
+          "term": "after the meeting",
+          "meaning": "회의 후에"
+        }
+      ],
+      "note": "be about to + 동사원형은 막 ~하려는 순간을 뜻합니다. after는 뒤에 명사나 문장이 올 수 있습니다.",
+      "page": 14,
+      "id": "2026-11-18",
+      "audio": "Se202611_18. 메시지를 보낼게요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 19,
+      "date": "11월 19일",
+      "weekday": "목요일",
+      "title": "오랜만에 안부 나누기",
+      "key_en": "Is this a good time to talk?",
+      "key_ko": "지금 통화하기 괜찮으세요?",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Is this a good time to talk?",
+          "ko": "지금 통화하기 괜찮으세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "Hi Aaron, is this a good time to talk?",
+          "ko": "안녕하세요, Aaron. 지금 통화하기 괜찮으세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Hey, yes, I'm free right now. What's up?",
+          "ko": "네, 지금 괜찮아요. 무슨 일이세요?"
+        },
+        {
+          "speaker": "B",
+          "en": "I just wanted to catch up. It's been a while.",
+          "ko": "그냥 근황을 나누고 싶었어요. 오랜만이잖아요."
+        },
+        {
+          "speaker": "A",
+          "en": "I know. I was just thinking about you.",
+          "ko": "그러게요. 마침 당신 생각을 하고 있었어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "a good time to talk",
+          "meaning": "통화하기 좋은 시간"
+        },
+        {
+          "term": "be free",
+          "meaning": "시간이 있다"
+        },
+        {
+          "term": "What's up?",
+          "meaning": "무슨 일이세요? / 어떻게 지내세요?"
+        },
+        {
+          "term": "catch up",
+          "meaning": "밀린 이야기·근황을 나누다"
+        },
+        {
+          "term": "It's been a while",
+          "meaning": "오랜만이에요"
+        }
+      ],
+      "note": "catch up은 오랜만에 만나거나 통화해 서로의 근황을 나누는 표현입니다.",
+      "page": 15,
+      "id": "2026-11-19",
+      "audio": "Se202611_19. 지금 통화 가능해요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 20,
+      "date": "11월 20일",
+      "weekday": "금요일",
+      "title": "공항 도착 후 연락하기",
+      "key_en": "Let me know when you arrive.",
+      "key_ko": "도착하면 알려주세요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "Let me know when you arrive.",
+          "ko": "도착하면 알려주세요."
+        },
+        {
+          "speaker": "B",
+          "en": "I'm at the airport. My flight just landed.",
+          "ko": "공항에 있어요. 비행기가 방금 착륙했어요."
+        },
+        {
+          "speaker": "A",
+          "en": "Oh, great! Let me know when you arrive at the exit. I'll drive around.",
+          "ko": "아, 잘됐네요! 출구에 도착하면 알려주세요. 제가 차를 몰고 주변을 돌게요."
+        },
+        {
+          "speaker": "B",
+          "en": "Will do. My bag should come out soon. Maybe 10 minutes?",
+          "ko": "그럴게요. 제 가방이 곧 나올 거예요. 한 10분쯤 걸릴까요?"
+        },
+        {
+          "speaker": "A",
+          "en": "No problem.",
+          "ko": "괜찮아요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "let me know",
+          "meaning": "알려주세요"
+        },
+        {
+          "term": "arrive",
+          "meaning": "도착하다"
+        },
+        {
+          "term": "flight",
+          "meaning": "항공편"
+        },
+        {
+          "term": "land",
+          "meaning": "착륙하다"
+        },
+        {
+          "term": "drive around",
+          "meaning": "차를 몰고 주변을 돌다"
+        },
+        {
+          "term": "Will do",
+          "meaning": "그렇게 할게요"
+        }
+      ],
+      "note": "when you arrive는 도착하는 시점을 나타냅니다. Will do는 요청을 받아들이는 짧은 대답입니다.",
+      "page": 16,
+      "id": "2026-11-20",
+      "audio": "Se202611_20. 도착하면 알려 줘요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 23,
+      "date": "11월 23일",
+      "weekday": "월요일",
+      "title": "유머 감각 칭찬하기",
+      "key_en": "You have a great sense of humor.",
+      "key_ko": "유머 감각이 정말 좋으시네요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "You have a great sense of humor.",
+          "ko": "유머 감각이 정말 좋으시네요."
+        },
+        {
+          "speaker": "B",
+          "en": "That presentation was so good.",
+          "ko": "발표 정말 좋았어요."
+        },
+        {
+          "speaker": "A",
+          "en": "Thanks. I tried to make it a little less boring than usual.",
+          "ko": "고마워요. 평소보다 조금 덜 지루하게 만들려고 노력했어요."
+        },
+        {
+          "speaker": "B",
+          "en": "You have a great sense of humor. Those jokes were perfectly timed.",
+          "ko": "번역 확인 필요"
+        },
+        {
+          "speaker": "A",
+          "en": "I'm glad you enjoyed them.",
+          "ko": "재미있게 들어주셨다니 기뻐요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "sense of humor",
+          "meaning": "유머 감각"
+        },
+        {
+          "term": "presentation",
+          "meaning": "발표"
+        },
+        {
+          "term": "less boring than usual",
+          "meaning": "평소보다 덜 지루한"
+        },
+        {
+          "term": "perfectly timed",
+          "meaning": "타이밍이 완벽한"
+        },
+        {
+          "term": "enjoy",
+          "meaning": "즐기다"
+        }
+      ],
+      "note": "less + 형용사 + than은 '~보다 덜 ...한'이라는 비교 표현입니다.",
+      "page": 17,
+      "id": "2026-11-23",
+      "audio": "Se202611_23. 유머 감각이 정말 좋으시네요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 24,
+      "date": "11월 24일",
+      "weekday": "화요일",
+      "title": "영어 실력 칭찬하기",
+      "key_en": "You're doing really well.",
+      "key_ko": "정말 잘하고 계세요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "You're doing really well.",
+          "ko": "정말 잘하고 계세요."
+        },
+        {
+          "speaker": "B",
+          "en": "I feel like my English isn't getting any better.",
+          "ko": "제 영어 실력이 전혀 늘지 않는 것 같아요."
+        },
+        {
+          "speaker": "A",
+          "en": "You're doing really well.",
+          "ko": "정말 잘하고 계세요."
+        },
+        {
+          "speaker": "B",
+          "en": "Do you really think so?",
+          "ko": "정말 그렇게 생각하세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Absolutely. Your pronunciation has improved so much.",
+          "ko": "그럼요. 발음이 정말 많이 좋아졌어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "feel like",
+          "meaning": "~라고 느끼다"
+        },
+        {
+          "term": "get better",
+          "meaning": "나아지다"
+        },
+        {
+          "term": "do well",
+          "meaning": "잘하다"
+        },
+        {
+          "term": "pronunciation",
+          "meaning": "발음"
+        },
+        {
+          "term": "improve",
+          "meaning": "향상되다"
+        }
+      ],
+      "note": "현재완료 has improved는 과거부터 지금까지의 변화·향상된 결과를 나타냅니다.",
+      "page": 18,
+      "id": "2026-11-24",
+      "audio": "Se202611_24. 정말 잘하고 있어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 25,
+      "date": "11월 25일",
+      "weekday": "수요일",
+      "title": "능숙한 실력 칭찬하기",
+      "key_en": "You make it look easy.",
+      "key_ko": "정말 쉽게 해내시는 것 같아요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "You make it look easy.",
+          "ko": "정말 쉽게 해내시는 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "en": "Wow, I've been watching you play. You make it look easy.",
+          "ko": "와, 계속 연주(경기)하는 걸 봤어요. 정말 쉽게 해내시는 것 같네요."
+        },
+        {
+          "speaker": "A",
+          "en": "Thank you. It definitely wasn't easy at the beginning.",
+          "ko": "고마워요. 처음에는 확실히 쉽지 않았어요."
+        },
+        {
+          "speaker": "B",
+          "en": "How long have you been playing?",
+          "ko": "얼마나 오래 연주(운동)해 오셨어요?"
+        },
+        {
+          "speaker": "A",
+          "en": "About 8 years. I started when I was 10.",
+          "ko": "약 8년이요. 열 살 때 시작했어요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "make it look easy",
+          "meaning": "쉽게 해내는 것처럼 보이게 하다"
+        },
+        {
+          "term": "I've been watching",
+          "meaning": "계속 지켜보고 있었다"
+        },
+        {
+          "term": "definitely",
+          "meaning": "확실히"
+        },
+        {
+          "term": "at the beginning",
+          "meaning": "처음에는"
+        },
+        {
+          "term": "How long have you been ~ing?",
+          "meaning": "얼마나 오래 ~해 오셨나요?"
+        }
+      ],
+      "note": "How long have you been + 동사-ing?는 과거에 시작해 현재까지 이어지는 기간을 물을 때 씁니다.",
+      "page": 19,
+      "id": "2026-11-25",
+      "audio": "Se202611_25. 쉬워 보이게 하네요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 26,
+      "date": "11월 26일",
+      "weekday": "목요일",
+      "title": "시험 앞둔 친구 응원하기",
+      "key_en": "I'm rooting for you.",
+      "key_ko": "진심으로 응원하고 있어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I'm rooting for you.",
+          "ko": "진심으로 응원하고 있어요."
+        },
+        {
+          "speaker": "B",
+          "en": "My final exams are next week. I'm feeling really pressured.",
+          "ko": "다음 주에 기말고사가 있어요. 부담이 정말 커요."
+        },
+        {
+          "speaker": "A",
+          "en": "I know how hard you've been studying. I'm rooting for you.",
+          "ko": "얼마나 열심히 공부해 왔는지 알아요. 진심으로 응원하고 있어요."
+        },
+        {
+          "speaker": "B",
+          "en": "Thank you.",
+          "ko": "고마워요."
+        },
+        {
+          "speaker": "A",
+          "en": "You're going to do great. You always do.",
+          "ko": "분명 잘할 거예요. 늘 잘해 왔잖아요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "root for",
+          "meaning": "응원하다"
+        },
+        {
+          "term": "final exams",
+          "meaning": "기말고사"
+        },
+        {
+          "term": "feel pressured",
+          "meaning": "부담을 느끼다"
+        },
+        {
+          "term": "how hard",
+          "meaning": "얼마나 열심히"
+        },
+        {
+          "term": "do great",
+          "meaning": "아주 잘하다"
+        }
+      ],
+      "note": "root for는 경기뿐 아니라 시험·도전 등에서 누군가를 응원할 때도 씁니다.",
+      "page": 20,
+      "id": "2026-11-26",
+      "audio": "Se202611_26. 응원하고 있어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 27,
+      "date": "11월 27일",
+      "weekday": "금요일",
+      "title": "새로운 도전을 응원하기",
+      "key_en": "I believe in you.",
+      "key_ko": "당신을 믿어요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "I believe in you.",
+          "ko": "당신을 믿어요."
+        },
+        {
+          "speaker": "B",
+          "en": "I decided to start my own business.",
+          "ko": "제 사업을 시작하기로 결심했어요."
+        },
+        {
+          "speaker": "A",
+          "en": "That takes a lot of courage. I believe in you.",
+          "ko": "정말 큰 용기가 필요한 일이네요. 저는 당신을 믿어요."
+        },
+        {
+          "speaker": "B",
+          "en": "Do you really think I can make it work?",
+          "ko": "제가 정말 이 일을 성공시킬 수 있을 거라고 생각하세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "Absolutely. You've always had the passion and the drive.",
+          "ko": "물론이죠. 당신은 늘 열정과 추진력이 있었잖아요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "believe in",
+          "meaning": "~을 믿다, 능력을 신뢰하다"
+        },
+        {
+          "term": "start my own business",
+          "meaning": "내 사업을 시작하다"
+        },
+        {
+          "term": "take courage",
+          "meaning": "용기가 필요하다"
+        },
+        {
+          "term": "make it work",
+          "meaning": "성공시키다, 잘되게 하다"
+        },
+        {
+          "term": "passion",
+          "meaning": "열정"
+        },
+        {
+          "term": "drive",
+          "meaning": "추진력"
+        }
+      ],
+      "note": "believe in you는 단순히 말을 믿는다는 뜻보다 상대방의 능력과 가능성을 믿고 지지한다는 뜻입니다.",
+      "page": 21,
+      "id": "2026-11-27",
+      "audio": "Se202611_27. 당신을 믿어요.mp3"
+    },
+    {
+      "month": "2026-11",
+      "day": 30,
+      "date": "11월 30일",
+      "weekday": "월요일",
+      "title": "가족사진 속 언니 소개하기",
+      "key_en": "She's my older sister.",
+      "key_ko": "그녀는 제 언니예요.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "en": "She's my older sister.",
+          "ko": "그녀는 제 언니예요."
+        },
+        {
+          "speaker": "B",
+          "en": "Is this a family photo? Who's the woman next to you?",
+          "ko": "가족사진인가요? 옆에 있는 여성분은 누구세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "She's my older sister. We're very different, but really close.",
+          "ko": "번역 확인 필요"
+        },
+        {
+          "speaker": "B",
+          "en": "You don't look alike at all. Does she live near you?",
+          "ko": "두 분은 전혀 닮지 않았네요. 언니가 가까운 곳에 사세요?"
+        },
+        {
+          "speaker": "A",
+          "en": "No, she lives in Busan.",
+          "ko": "아니요, 부산에 살아요."
+        }
+      ],
+      "expressions": [
+        {
+          "term": "older sister",
+          "meaning": "언니, 누나"
+        },
+        {
+          "term": "family photo",
+          "meaning": "가족사진"
+        },
+        {
+          "term": "next to",
+          "meaning": "~옆에"
+        },
+        {
+          "term": "look alike",
+          "meaning": "서로 닮다"
+        },
+        {
+          "term": "at all",
+          "meaning": "전혀 (부정문에서 강조)"
+        },
+        {
+          "term": "live near",
+          "meaning": "가까이 살다"
+        }
+      ],
+      "note": "look alike는 외모가 서로 닮았다는 뜻입니다. close는 관계가 친밀하다는 의미로도 쓰입니다.",
+      "page": 22,
+      "id": "2026-11-30",
+      "audio": "Se202611_30. 그녀는 제 언니예요.mp3"
+    }
+  ]
+}

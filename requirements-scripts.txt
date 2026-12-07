@@ -1,0 +1,2 @@
+# scripts/build_month.py, scripts/verify_all.py 에서만 사용
+pymupdf>=1.24

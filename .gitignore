@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 원본 PDF는 개인 학습자료라 저장소에 올리지 않는다.
+# (scripts/build_month.py 로 lessons.json 을 만들 때만 로컬에서 사용)
+source/
+
+# macOS
+.DS_Store
+
+# 내려받기 중간 파일
+tmp_pdf/
