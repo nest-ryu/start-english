@@ -14,6 +14,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -44,6 +45,17 @@ def norm(text: str) -> str:
     return re.sub(r"\s+", "", text or "")
 
 
+HANGUL_RE = re.compile(r"[\uac00-\ud7a3]")
+LATIN_RE = re.compile(r"[A-Za-z]")
+
+
+def _has_en(text: str) -> bool:
+    return bool(LATIN_RE.search(text))
+
+
+def _has_ko(text: str) -> bool:
+    return bool(HANGUL_RE.search(text))
+
 # --------------------------------------------------------------------------
 # 1~2. 데이터와 오디오
 # --------------------------------------------------------------------------
@@ -69,6 +81,15 @@ def check_data() -> dict[str, dict]:
                   f"{where}: 대화에 빈 문장이 있습니다")
             check(bool(l["expressions"]) and all(e["term"] and e["meaning"] for e in l["expressions"]),
                   f"{where}: 표현에 빈 항목이 있습니다")
+            pattern = l.get("key_pattern", "")
+            check(bool(pattern), f"{where}: key_pattern 이 비었습니다")
+            check(pattern.count(" : ") == 1, f"{where}: key_pattern 형식이 '영어 : 한국어'가 아닙니다 - {pattern!r}")
+            sims = l.get("similar_expressions") or []
+            check(2 <= len(sims) <= 3, f"{where}: 비슷한 활용 표현이 {len(sims)}개입니다(2~3개 필요)")
+            check(all(isinstance(s, dict) and s.get("en") and s.get("ko") for s in sims),
+                  f"{where}: 비슷한 활용 표현에 빈 문장이 있습니다")
+            check(all(_has_en(s.get("en", "")) and _has_ko(s.get("ko", "")) for s in sims),
+                  f"{where}: 비슷한 활용 표현의 영어·한국어가 뒤바뀌었거나 비었습니다")
             check(l["id"] == f"{month}-{l['day']:02d}", f"{where}: id 형식이 다릅니다")
 
             audio_name = l.get("audio", "")
@@ -107,6 +128,16 @@ def check_pdfs(data_by_month: dict[str, dict]) -> None:
             check(norm(l["key_en"]) in text, f"{where}: 핵심 문장이 빠졌습니다")
             check(norm(l["key_ko"]) in text, f"{where}: 핵심 문장 번역이 빠졌습니다")
             check(norm(l["title"]) in text, f"{where}: 제목이 빠졌습니다")
+            check(norm(l["key_pattern"]) in text, f"{where}: 핵심 패턴이 빠졌습니다")
+            check("비슷한활용표현" in text, f"{where}: '비슷한 활용 표현' 항목이 없습니다")
+            for s in l["similar_expressions"]:
+                if norm(s["en"]) not in text:
+                    failures.append(f"{where}: 비슷한 활용 표현 누락 - {s['en'][:40]}")
+                    break
+            for s in l["similar_expressions"]:
+                if norm(s["ko"]) not in text:
+                    failures.append(f"{where}: 비슷한 활용 표현 해석 누락 - {s['ko'][:30]}")
+                    break
             for d in l["dialogue"]:
                 if norm(d["en"]) not in text:
                     failures.append(f"{where}: 대화 문장 누락 - {d['en'][:40]}")
@@ -144,6 +175,15 @@ def check_app(data_by_month: dict[str, dict]) -> None:
             check(at.text_input[0].value == "", f"{month} {l['date']}: 날짜 입력창이 비워지지 않았습니다")
             check(len(at.get("audio")) == 1, f"{month} {l['date']}: 오디오 플레이어가 없습니다")
             check(len(at.get("download_button")) == 1, f"{month} {l['date']}: PDF 버튼이 없습니다")
+            texts = [html.unescape(m.value) for m in at.markdown]
+            check(any("핵심 표현 & 비슷한 활용 표현" in t for t in texts),
+                  f"{month} {l['date']}: 3번 항목(핵심 표현 & 비슷한 활용 표현)이 없습니다")
+            check(not any("주요 단어와 표현" in t for t in texts),
+                  f"{month} {l['date']}: 예전 3번 항목(주요 단어와 표현)이 남아 있습니다")
+            check(any(norm(l["key_pattern"]) in norm(t) for t in texts),
+                  f"{month} {l['date']}: 핵심 패턴이 화면에 없습니다")
+            check(all(any(norm(s["en"]) in norm(t) for t in texts) for s in l["similar_expressions"]),
+                  f"{month} {l['date']}: 비슷한 활용 표현이 화면에 없습니다")
 
     # 이전/다음 버튼
     at.selectbox[0].set_value(sorted(data_by_month)[0]).run()

@@ -170,11 +170,31 @@ for line in lesson["dialogue"]:
     )
 st.markdown("".join(dialogue_html), unsafe_allow_html=True)
 
-st.markdown("#### 주요 단어와 표현")
-rows = ["| 표현 | 뜻 |", "|:--|:--|"]
-for item in lesson["expressions"]:
-    rows.append(f"| {item['term']} | {item['meaning']} |")
-st.markdown("\n".join(rows))
+st.markdown("#### 핵심 표현 & 비슷한 활용 표현")
+practice = ['<div style="border:1px solid #e2e8f0;border-radius:6px;padding:12px 16px;margin:4px 0 16px 0;">'
+            '<div style="font-size:1.05rem;font-weight:700;line-height:1.4;">'
+            f'{html.escape(lesson["key_en"])}</div>'
+            '<div style="color:#64748b;margin-top:3px;">'
+            f'{html.escape(lesson["key_ko"])}</div>'
+            '<div style="margin-top:12px;padding-top:10px;border-top:1px solid #eef2f6;">'
+            '<div style="font-size:0.7rem;letter-spacing:0.09em;color:#94a3b8;">핵심 패턴</div>'
+            '<div style="font-weight:700;margin-top:3px;">'
+            f'{html.escape(lesson["key_pattern"])}</div>'
+            '</div>']
+if lesson.get("similar_expressions"):
+    practice.append('<div style="margin-top:12px;padding-top:10px;border-top:1px solid #eef2f6;">'
+                    '<div style="font-size:0.7rem;letter-spacing:0.09em;color:#94a3b8;">비슷한 활용 표현</div>'
+                    '<div style="margin-top:6px;">')
+    for item in lesson["similar_expressions"]:
+        practice.append(
+            '<div style="margin:0 0 10px 0;">'
+            f'<div style="line-height:1.45;"><span style="color:#94a3b8;margin-right:6px;">·</span>{html.escape(item["en"])}</div>'
+            f'<div style="color:#64748b;padding-left:12px;">{html.escape(item["ko"])}</div>'
+            '</div>'
+        )
+    practice.append('</div></div>')
+practice.append('</div>')
+st.markdown("".join(practice), unsafe_allow_html=True)
 
 st.markdown("#### 학습 포인트")
 st.markdown(

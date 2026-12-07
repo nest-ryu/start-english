@@ -37,7 +37,7 @@ CONTENT_W = PAGE_W - 2 * MARGIN_X
 CHECKLIST = [
     "핵심 문장을 소리 내어 3번 읽기",
     "대화를 A·B 역할을 나누어 읽기",
-    "주요 표현을 우리말 뜻 없이 말해 보기",
+    "핵심 패턴으로 내 문장을 만들어 말해 보기",
 ]
 
 _fonts = None
@@ -78,10 +78,12 @@ def _styles():
     s["speaker"] = ParagraphStyle("speaker", fontName=bold, fontSize=10.5, leading=16, textColor=INK)
     s["en"] = ParagraphStyle("en", fontName=body, fontSize=10.5, leading=16, textColor=INK)
     s["ko"] = ParagraphStyle("ko", fontName=body, fontSize=9, leading=14, textColor=GRAY)
-    s["term"] = ParagraphStyle("term", fontName=bold, fontSize=9.5, leading=14, textColor=INK)
-    s["meaning"] = ParagraphStyle("meaning", fontName=body, fontSize=9.5, leading=14, textColor=INK)
+    s["practice_en"] = ParagraphStyle("practice_en", fontName=bold, fontSize=10.5, leading=15, textColor=INK)
+    s["pattern"] = ParagraphStyle("pattern", fontName=bold, fontSize=10, leading=15, textColor=INK)
+    s["sim_en"] = ParagraphStyle("sim_en", fontName=body, fontSize=10, leading=15, textColor=INK)
+    s["sim_ko"] = ParagraphStyle("sim_ko", fontName=body, fontSize=9, leading=13, textColor=GRAY)
     s["note"] = ParagraphStyle("note", fontName=body, fontSize=9, leading=15, textColor=INK)
-    s["check"] = ParagraphStyle("check", fontName=body, fontSize=9.5, leading=18, textColor=INK)
+    s["check"] = ParagraphStyle("check", fontName=body, fontSize=9.5, leading=16, textColor=INK)
     return s
 
 
@@ -121,22 +123,34 @@ def _box(flowables, pad=9):
     return t
 
 
-def _expression_table(expressions, styles):
-    rows = [[Paragraph("표현", styles["label"]), Paragraph("뜻", styles["label"])]]
-    for item in expressions:
-        rows.append([Paragraph(escape(item.get("term", "")), styles["term"]),
-                     Paragraph(escape(item.get("meaning", "")), styles["meaning"])])
-    t = Table(rows, colWidths=[70 * mm, CONTENT_W - 70 * mm])
-    style = [
+def _practice_table(lesson, styles):
+    """3번 항목: 핵심 문장 · 핵심 패턴 · 비슷한 활용 표현."""
+    key_cell = [Paragraph(escape(lesson.get("key_en", "")), styles["practice_en"]),
+                Paragraph(escape(lesson.get("key_ko", "")), styles["ko"])]
+
+    sim_cell = []
+    for item in lesson.get("similar_expressions") or []:
+        sim_cell.append(Paragraph("·&nbsp;&nbsp;" + escape(item.get("en", "")), styles["sim_en"]))
+        sim_cell.append(Paragraph(escape(item.get("ko", "")), styles["sim_ko"]))
+        sim_cell.append(Spacer(1, 5))
+    if sim_cell:
+        sim_cell.pop()
+
+    rows = [
+        [Paragraph("핵심 문장", styles["label"]), key_cell],
+        [Paragraph("핵심 패턴", styles["label"]),
+         Paragraph(escape(lesson.get("key_pattern", "")), styles["pattern"])],
+        [Paragraph("비슷한 활용 표현", styles["label"]), sim_cell],
+    ]
+    t = Table(rows, colWidths=[26 * mm, CONTENT_W - 26 * mm])
+    t.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("LEFTPADDING", (0, 0), (-1, -1), 0),
         ("RIGHTPADDING", (0, 0), (-1, -1), 4),
-        ("TOPPADDING", (0, 0), (-1, -1), 4),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-        ("LINEBELOW", (0, 0), (-1, 0), 0.8, RULE),
-        ("LINEBELOW", (0, 1), (-1, -1), 0.4, RULE),
-    ]
-    t.setStyle(TableStyle(style))
+        ("TOPPADDING", (0, 0), (-1, -1), 5),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
+        ("LINEBELOW", (0, 0), (-1, -2), 0.4, RULE),
+    ]))
     return t
 
 
@@ -208,11 +222,11 @@ def build_lesson_pdf(lesson, month_label):
     story.append(_dialogue_table(lesson.get("dialogue", []), styles))
     story.append(Spacer(1, 4))
 
-    if lesson.get("expressions"):
+    if lesson.get("key_pattern"):
         story.append(KeepTogether([
-            _heading("주요 단어와 표현", styles),
-            Spacer(1, 5),
-            _expression_table(lesson["expressions"], styles),
+            _heading("핵심 표현 & 비슷한 활용 표현", styles),
+            Spacer(1, 7),
+            _practice_table(lesson, styles),
         ]))
         story.append(Spacer(1, 14))
 
@@ -222,11 +236,11 @@ def build_lesson_pdf(lesson, month_label):
             Spacer(1, 5),
             _box([Paragraph(escape(lesson["note"]), styles["note"])], pad=8),
         ]))
-        story.append(Spacer(1, 14))
+        story.append(Spacer(1, 10))
 
-    check_items = [Paragraph("오늘의 학습 체크", styles["label"]), Spacer(1, 3)]
+    check_items = [Paragraph("오늘의 학습 체크", styles["label"]), Spacer(1, 2)]
     check_items += [Paragraph(f"□&nbsp;&nbsp;{escape(item)}", styles["check"]) for item in CHECKLIST]
-    story.append(KeepTogether([_box(check_items, pad=9)]))
+    story.append(KeepTogether([_box(check_items, pad=8)]))
 
     doc.build(story, onFirstPage=_footer(month_label), onLaterPages=_footer(month_label))
     buf.seek(0)

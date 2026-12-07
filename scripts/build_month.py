@@ -20,6 +20,10 @@
  2. 오디오 파일명 규칙 `Se<YYYYMM>_<DD>. 제목.mp3`으로 날짜와 파일을 연결한다.
  3. 회차 수, 필수 항목 누락, 오디오 누락/중복을 검사하고 결과를 출력한다.
  4. data/<month>/lessons.json 을 쓴다. (앱은 이 파일만 읽는다)
+    - `key_pattern` / `similar_expressions` 는 PDF에서 뽑을 수 없으므로 사람이 쓴다.
+      같은 폴더의 기존 lessons.json 에 있으면 날짜(day) 기준으로 그대로 이어받고,
+      비어 있는 회차는 '채울 항목'으로 알려 준다.
+    - `expressions`(주요 단어와 표현)는 자료로 보관하지만 앱·PDF의 3번 항목에는 쓰지 않는다.
 
 검사에서 문제가 있으면 종료 코드 1로 끝난다.
 """
@@ -56,6 +60,11 @@ WEEKDAY_SHORT_KO = {"월": "월요일", "화": "화요일", "수": "수요일", 
                     "금": "금요일", "토": "토요일", "일": "일요일"}
 # 원본 PDF가 "at 8:15" 같은 표현을 콜론에서 잘라 "at 8" / "15: ..."로 만든 경우 복원
 COLON_SPLIT_RE = re.compile(r"^(\d{1,2}):\s*(.+)$")
+
+# lessons.json 에 쓰는 필드 순서 (key_pattern·similar_expressions 는 사람이 채우는 값)
+FIELD_ORDER = ["month", "day", "date", "weekday", "title", "key_en", "key_ko",
+               "key_pattern", "similar_expressions", "dialogue", "expressions",
+               "note", "page", "id", "audio"]
 
 
 def has_hangul(text: str) -> bool:
@@ -348,6 +357,26 @@ def build(pdf_path: str, month: str | None, audio_dir: str, out_dir: str) -> int
             problems.append(f"오디오는 있지만 대응하는 회차가 없습니다: {audio_map[day]['name']}")
 
     label = f"{month[:4]}년 {int(month[5:]):02d}월"
+    out_path = os.path.join(out_dir, "lessons.json")
+
+    # ---- 핵심 패턴·비슷한 활용 표현: 기존 lessons.json 에서 날짜 기준으로 이어받기 ----
+    previous: dict[int, dict] = {}
+    if os.path.isfile(out_path):
+        try:
+            with open(out_path, "r", encoding="utf-8") as f:
+                for old in json.load(f).get("lessons", []):
+                    previous[old.get("day")] = old
+        except (ValueError, OSError):
+            previous = {}
+    pending: list[str] = []
+    for lesson in lessons:
+        old = previous.get(lesson["day"], {})
+        lesson["key_pattern"] = (old.get("key_pattern") or "").strip()
+        lesson["similar_expressions"] = old.get("similar_expressions") or []
+        if not lesson["key_pattern"] or len(lesson["similar_expressions"]) < 2:
+            pending.append(lesson["date"])
+    lessons = [{k: l[k] for k in FIELD_ORDER if k in l} for l in lessons]
+
     payload = {
         "month": month,
         "label": label,
@@ -358,7 +387,6 @@ def build(pdf_path: str, month: str | None, audio_dir: str, out_dir: str) -> int
     }
 
     os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, "lessons.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
@@ -366,6 +394,10 @@ def build(pdf_path: str, month: str | None, audio_dir: str, out_dir: str) -> int
     print(f"[{month}] {label} — 회차 {len(lessons)}개, 오디오 {len(audio_map)}개")
     print("  날짜: " + ", ".join(f"{l['day']}일" for l in lessons))
     print(f"  저장: {out_path}")
+    if pending:
+        print(f"  채울 항목 {len(pending)}회차: 핵심 패턴(key_pattern)과 비슷한 활용 표현 2~3개가 비어 있습니다")
+        print("   - " + ", ".join(pending))
+        print("   lessons.json 의 key_pattern / similar_expressions 를 채운 뒤 python scripts/verify_all.py 를 실행하세요.")
     if problems:
         print(f"  문제 {len(problems)}건:")
         for p in problems:

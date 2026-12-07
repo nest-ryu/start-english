@@ -35,6 +35,21 @@
       "title": "저녁 약속 정하기",
       "key_en": "How about we go somewhere hip?",
       "key_ko": "어딘가 요즘 뜨는 곳에 가는 건 어때요?",
+      "key_pattern": "How about we ~? : 우리 ~하는 건 어때요?",
+      "similar_expressions": [
+        {
+          "en": "How about we grab a bite after work?",
+          "ko": "퇴근하고 간단히 뭐 좀 먹는 건 어때요?"
+        },
+        {
+          "en": "How about we take a short break?",
+          "ko": "잠깐 쉬는 건 어때요?"
+        },
+        {
+          "en": "How about we try that new place?",
+          "ko": "그 새로 생긴 곳에 가 보는 건 어때요?"
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -92,6 +107,21 @@
       "title": "퇴근 후 커피 모임 초대하기",
       "key_en": "I'd love to join.",
       "key_ko": "저도 함께하고 싶어요.",
+      "key_pattern": "I'd love to ~ : ~하고 싶어요",
+      "similar_expressions": [
+        {
+          "en": "I'd love to come along.",
+          "ko": "저도 같이 가고 싶어요."
+        },
+        {
+          "en": "I'd love to hear more about it.",
+          "ko": "그 이야기 더 듣고 싶어요."
+        },
+        {
+          "en": "I'd love to see it someday.",
+          "ko": "언젠가 꼭 한번 보고 싶어요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -149,6 +179,21 @@
       "title": "커피 약속 시간 정하기",
       "key_en": "Wednesday is perfect.",
       "key_ko": "수요일이 딱 좋아요.",
+      "key_pattern": "~ is perfect : ~가 딱 좋아요",
+      "similar_expressions": [
+        {
+          "en": "Three o'clock is perfect for me.",
+          "ko": "3시가 제게 딱 좋아요."
+        },
+        {
+          "en": "Friday afternoon is perfect.",
+          "ko": "금요일 오후가 딱 좋아요."
+        },
+        {
+          "en": "That time is perfect for everyone.",
+          "ko": "그 시간이 모두에게 딱 좋아요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -206,6 +251,21 @@
       "title": "모임 초대를 정중히 거절하기",
       "key_en": "I'm afraid I can't make it.",
       "key_ko": "죄송하지만 참석하기 어려울 것 같아요.",
+      "key_pattern": "I'm afraid I can't ~ : 죄송하지만 ~할 수 없을 것 같아요",
+      "similar_expressions": [
+        {
+          "en": "I'm afraid I'm busy that day.",
+          "ko": "죄송하지만 그날은 바빠요."
+        },
+        {
+          "en": "I'm afraid I have other plans.",
+          "ko": "죄송하지만 다른 약속이 있어요."
+        },
+        {
+          "en": "I'm afraid I can't stay long.",
+          "ko": "죄송하지만 오래 머물 수는 없을 것 같아요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -268,6 +328,21 @@
       "title": "참석 여부를 나중에 알려주기",
       "key_en": "I'll check my schedule and let you know.",
       "key_ko": "일정을 확인하고 알려드릴게요.",
+      "key_pattern": "I'll check ~ and let you know : ~을 확인하고 알려드릴게요",
+      "similar_expressions": [
+        {
+          "en": "I'll check my calendar and let you know.",
+          "ko": "일정표를 확인하고 알려드릴게요."
+        },
+        {
+          "en": "I'll ask my manager and let you know.",
+          "ko": "팀장님께 여쭤보고 알려드릴게요."
+        },
+        {
+          "en": "I'll look into it and let you know.",
+          "ko": "알아보고 알려드릴게요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -330,6 +405,21 @@
       "title": "발표를 앞두고 긴장된 마음 표현하기",
       "key_en": "I'm a little nervous.",
       "key_ko": "조금 긴장돼요.",
+      "key_pattern": "I'm a little ~ : 조금 ~해요",
+      "similar_expressions": [
+        {
+          "en": "I'm a little worried about the presentation.",
+          "ko": "발표가 조금 걱정돼요."
+        },
+        {
+          "en": "I'm a little tired today.",
+          "ko": "오늘은 조금 피곤해요."
+        },
+        {
+          "en": "I'm a little confused.",
+          "ko": "조금 헷갈려요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -391,6 +481,21 @@
       "title": "기쁜 소식 전하기",
       "key_en": "I couldn't be happier.",
       "key_ko": "정말 더할 나위 없이 행복해요.",
+      "key_pattern": "I couldn't be ~ : 더할 나위 없이 ~해요",
+      "similar_expressions": [
+        {
+          "en": "I couldn't be more excited.",
+          "ko": "정말 더할 나위 없이 기뻐요."
+        },
+        {
+          "en": "I couldn't be prouder of you.",
+          "ko": "정말 더할 나위 없이 자랑스러워요."
+        },
+        {
+          "en": "This news couldn't be better.",
+          "ko": "이 소식보다 더 좋을 수는 없어요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -410,7 +515,7 @@
         {
           "speaker": "B",
           "en": "I couldn't be happier. I still can't believe it's real.",
-          "ko": "번역 확인 필요"
+          "ko": "정말 더할 나위 없이 행복해요. 아직도 이게 진짜인지 믿기지 않아요."
         },
         {
           "speaker": "A",
@@ -453,6 +558,21 @@
       "title": "기대했던 영화에 실망하기",
       "key_en": "I had high hopes for this movie.",
       "key_ko": "이 영화에 큰 기대를 했어요.",
+      "key_pattern": "I had high hopes for ~ : ~에 큰 기대를 했어요",
+      "similar_expressions": [
+        {
+          "en": "I had high hopes for this restaurant.",
+          "ko": "이 식당에 큰 기대를 했어요."
+        },
+        {
+          "en": "I had high hopes for the new album.",
+          "ko": "새 앨범에 큰 기대를 했어요."
+        },
+        {
+          "en": "I had high hopes for this trip.",
+          "ko": "이번 여행에 큰 기대를 했어요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -515,6 +635,21 @@
       "title": "힘들었을 상황에 공감하기",
       "key_en": "That must have been tough.",
       "key_ko": "정말 힘드셨겠어요.",
+      "key_pattern": "That must have been ~ : 정말 ~했겠어요",
+      "similar_expressions": [
+        {
+          "en": "That must have been hard for you.",
+          "ko": "정말 힘드셨겠어요."
+        },
+        {
+          "en": "That must have been a long trip.",
+          "ko": "정말 긴 여행이었겠어요."
+        },
+        {
+          "en": "That must have been so tiring.",
+          "ko": "정말 피곤하셨겠어요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -577,6 +712,21 @@
       "title": "운동하고 싶은 기분 표현하기",
       "key_en": "I'm in the mood to exercise.",
       "key_ko": "운동하고 싶은 기분이에요.",
+      "key_pattern": "I'm in the mood to ~ : ~하고 싶은 기분이에요",
+      "similar_expressions": [
+        {
+          "en": "I'm in the mood to walk by the river.",
+          "ko": "강변을 걷고 싶은 기분이에요."
+        },
+        {
+          "en": "I'm in the mood for something sweet.",
+          "ko": "달콤한 게 먹고 싶은 기분이에요."
+        },
+        {
+          "en": "I'm not in the mood to go out.",
+          "ko": "나갈 기분이 아니에요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -639,6 +789,21 @@
       "title": "나중에 다시 전화하기",
       "key_en": "Can I call you back later?",
       "key_ko": "나중에 다시 전화드려도 될까요?",
+      "key_pattern": "Can I ~ later? : 나중에 ~해도 될까요?",
+      "similar_expressions": [
+        {
+          "en": "Can I call you back in ten minutes?",
+          "ko": "10분 뒤에 다시 전화드려도 될까요?"
+        },
+        {
+          "en": "Can I get back to you later?",
+          "ko": "나중에 다시 연락드려도 될까요?"
+        },
+        {
+          "en": "Can I text you later today?",
+          "ko": "오늘 나중에 문자드려도 될까요?"
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -701,6 +866,21 @@
       "title": "천천히 말해 달라고 부탁하기",
       "key_en": "Could you speak more slowly?",
       "key_ko": "좀 더 천천히 말씀해 주시겠어요?",
+      "key_pattern": "Could you ~? : ~해 주시겠어요?",
+      "similar_expressions": [
+        {
+          "en": "Could you say that again, please?",
+          "ko": "다시 한 번 말씀해 주시겠어요?"
+        },
+        {
+          "en": "Could you speak a little louder?",
+          "ko": "조금 더 크게 말씀해 주시겠어요?"
+        },
+        {
+          "en": "Could you repeat the order number?",
+          "ko": "주문 번호를 다시 말씀해 주시겠어요?"
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -767,6 +947,21 @@
       "title": "회의 후 메시지 보내기",
       "key_en": "I'll send you a message.",
       "key_ko": "메시지를 보내드릴게요.",
+      "key_pattern": "I'll send you ~ : ~을 보내드릴게요",
+      "similar_expressions": [
+        {
+          "en": "I'll send you the file after the meeting.",
+          "ko": "회의 후에 파일을 보내드릴게요."
+        },
+        {
+          "en": "I'll send you the details by email.",
+          "ko": "자세한 내용은 이메일로 보내드릴게요."
+        },
+        {
+          "en": "I'll text you the address.",
+          "ko": "주소는 문자로 보내드릴게요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -833,6 +1028,21 @@
       "title": "오랜만에 안부 나누기",
       "key_en": "Is this a good time to talk?",
       "key_ko": "지금 통화하기 괜찮으세요?",
+      "key_pattern": "Is this a good time to ~? : 지금 ~하기 괜찮으세요?",
+      "similar_expressions": [
+        {
+          "en": "Is this a good time to call?",
+          "ko": "지금 전화드려도 괜찮으세요?"
+        },
+        {
+          "en": "Is this a good time to talk about the project?",
+          "ko": "지금 프로젝트 이야기하기 괜찮으세요?"
+        },
+        {
+          "en": "Is this a good time to talk for a minute?",
+          "ko": "지금 잠깐 이야기하기 괜찮으세요?"
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -895,6 +1105,21 @@
       "title": "공항 도착 후 연락하기",
       "key_en": "Let me know when you arrive.",
       "key_ko": "도착하면 알려주세요.",
+      "key_pattern": "Let me know when ~ : ~하면 알려주세요",
+      "similar_expressions": [
+        {
+          "en": "Let me know when you get home.",
+          "ko": "집에 도착하면 알려주세요."
+        },
+        {
+          "en": "Let me know when you're free.",
+          "ko": "시간 되시면 알려주세요."
+        },
+        {
+          "en": "Let me know if you need anything.",
+          "ko": "필요한 게 있으면 알려주세요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -961,6 +1186,21 @@
       "title": "유머 감각 칭찬하기",
       "key_en": "You have a great sense of humor.",
       "key_ko": "유머 감각이 정말 좋으시네요.",
+      "key_pattern": "You have a great sense of ~ : ~ 감각이 정말 좋으시네요",
+      "similar_expressions": [
+        {
+          "en": "You have a great sense of style.",
+          "ko": "스타일 감각이 정말 좋으시네요."
+        },
+        {
+          "en": "She has a great sense of direction.",
+          "ko": "그녀는 방향 감각이 정말 좋아요."
+        },
+        {
+          "en": "You have a good sense of timing.",
+          "ko": "타이밍 감각이 좋으시네요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -980,7 +1220,7 @@
         {
           "speaker": "B",
           "en": "You have a great sense of humor. Those jokes were perfectly timed.",
-          "ko": "번역 확인 필요"
+          "ko": "유머 감각이 정말 좋으시네요. 농담 타이밍도 딱 맞았어요."
         },
         {
           "speaker": "A",
@@ -1023,6 +1263,21 @@
       "title": "영어 실력 칭찬하기",
       "key_en": "You're doing really well.",
       "key_ko": "정말 잘하고 계세요.",
+      "key_pattern": "You're doing really well : 정말 잘하고 계세요",
+      "similar_expressions": [
+        {
+          "en": "You're doing a great job.",
+          "ko": "정말 잘하고 계세요."
+        },
+        {
+          "en": "You're getting better every day.",
+          "ko": "날마다 늘고 계세요."
+        },
+        {
+          "en": "Your pronunciation is getting much better.",
+          "ko": "발음이 훨씬 좋아지셨어요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -1085,6 +1340,21 @@
       "title": "능숙한 실력 칭찬하기",
       "key_en": "You make it look easy.",
       "key_ko": "정말 쉽게 해내시는 것 같아요.",
+      "key_pattern": "You make it look ~ : 정말 ~하게 해내시는 것 같아요",
+      "similar_expressions": [
+        {
+          "en": "You make it look simple.",
+          "ko": "정말 간단하게 해내시는 것 같아요."
+        },
+        {
+          "en": "You make hard things look easy.",
+          "ko": "어려운 일도 쉽게 해내시는 것 같아요."
+        },
+        {
+          "en": "She makes cooking look fun.",
+          "ko": "그녀는 요리를 정말 재미있게 해내는 것 같아요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -1147,6 +1417,21 @@
       "title": "시험 앞둔 친구 응원하기",
       "key_en": "I'm rooting for you.",
       "key_ko": "진심으로 응원하고 있어요.",
+      "key_pattern": "I'm rooting for ~ : ~을 응원하고 있어요",
+      "similar_expressions": [
+        {
+          "en": "We're all rooting for you.",
+          "ko": "우리 모두 당신을 응원하고 있어요."
+        },
+        {
+          "en": "I'm rooting for your team.",
+          "ko": "당신 팀을 응원하고 있어요."
+        },
+        {
+          "en": "Good luck. I'm rooting for you.",
+          "ko": "행운을 빌어요. 응원하고 있을게요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -1209,6 +1494,21 @@
       "title": "새로운 도전을 응원하기",
       "key_en": "I believe in you.",
       "key_ko": "당신을 믿어요.",
+      "key_pattern": "I believe in ~ : ~을 믿어요",
+      "similar_expressions": [
+        {
+          "en": "I believe in your idea.",
+          "ko": "당신의 아이디어를 믿어요."
+        },
+        {
+          "en": "We believe in what you're doing.",
+          "ko": "지금 하시는 일을 믿어요."
+        },
+        {
+          "en": "Believe in yourself.",
+          "ko": "자신을 믿으세요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -1275,6 +1575,21 @@
       "title": "가족사진 속 언니 소개하기",
       "key_en": "She's my older sister.",
       "key_ko": "그녀는 제 언니예요.",
+      "key_pattern": "He's / She's my ~ : 그는 / 그녀는 제 ~예요",
+      "similar_expressions": [
+        {
+          "en": "He's my younger brother.",
+          "ko": "그는 제 남동생이에요."
+        },
+        {
+          "en": "She's my cousin.",
+          "ko": "그녀는 제 사촌이에요."
+        },
+        {
+          "en": "They're my parents.",
+          "ko": "그분들은 제 부모님이에요."
+        }
+      ],
       "dialogue": [
         {
           "speaker": "A",
@@ -1289,7 +1604,7 @@
         {
           "speaker": "A",
           "en": "She's my older sister. We're very different, but really close.",
-          "ko": "번역 확인 필요"
+          "ko": "그녀는 제 언니예요. 성격은 아주 다른데 정말 가까워요."
         },
         {
           "speaker": "B",
