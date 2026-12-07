@@ -181,7 +181,7 @@ def _footer(month_label):
         canvas.line(MARGIN_X, 14 * mm, PAGE_W - MARGIN_X, 14 * mm)
         canvas.setFont(body, 7.5)
         canvas.setFillColor(LIGHT)
-        canvas.drawString(MARGIN_X, 10 * mm, f"스타트 잉글리시 · {month_label}")
+        canvas.drawString(MARGIN_X, 10 * mm, f"스타트 잉글리쉬 · {month_label}")
         canvas.drawRightString(PAGE_W - MARGIN_X, 10 * mm, f"{doc.page}")
         canvas.restoreState()
 
@@ -197,11 +197,11 @@ def build_lesson_pdf(lesson, month_label):
         leftMargin=MARGIN_X, rightMargin=MARGIN_X,
         topMargin=MARGIN_TOP, bottomMargin=MARGIN_BOTTOM,
         title=f"{lesson.get('date', '')} {lesson.get('title', '')}".strip(),
-        author="스타트 잉글리시 학습지",
+        author="스타트 잉글리쉬 학습지",
     )
 
     story = []
-    story.append(Paragraph(escape(f"스타트 잉글리시 · {month_label} 학습지"), styles["eyebrow"]))
+    story.append(Paragraph(escape(f"스타트 잉글리쉬 · {month_label} 학습지"), styles["eyebrow"]))
     story.append(Spacer(1, 3))
     story.append(_rule())
     story.append(Spacer(1, 8))

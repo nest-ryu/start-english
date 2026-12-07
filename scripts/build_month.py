@@ -106,7 +106,7 @@ def page_lines(page_dict: dict) -> list[dict]:
                 continue
             x0, y0, x1, y1 = line["bbox"]
             if y0 < 40 or y1 > 795:
-                continue  # 페이지 머리글(스타트 잉글리시 | ...)과 쪽번호 제외
+                continue  # 페이지 머리글(스타트 잉글리쉬 | ...)과 쪽번호 제외
             lines.append({"text": text, "x0": x0, "y0": y0, "x1": x1, "y1": y1})
     lines.sort(key=lambda l: (round(l["y0"], 1), l["x0"]))
     return lines

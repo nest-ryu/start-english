@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""스타트 잉글리시 — 월별 영어 회화 학습 앱.
+"""스타트 잉글리쉬 — 월별 영어 회화 학습 앱.
 
 data/<YYYY-MM>/lessons.json 과 data/<YYYY-MM>/audio/*.mp3 만 읽는다.
 새 달 자료는 data/2026-13/ 처럼 폴더를 추가하면 앱 수정 없이 목록에 나타난다.
@@ -16,7 +16,7 @@ import streamlit as st
 import config
 import pdf_export
 
-st.set_page_config(page_title="스타트 잉글리시", page_icon="📘", layout="centered")
+st.set_page_config(page_title="스타트 잉글리쉬", page_icon="📘", layout="centered")
 SEOUL = ZoneInfo("Asia/Seoul")
 
 
@@ -102,7 +102,7 @@ def on_day_submit():
 # --------------------------------------------------------------------------
 # 상단 조작부
 # --------------------------------------------------------------------------
-st.title("📘 스타트 잉글리시")
+st.title("📘 스타트 잉글리쉬")
 st.caption("월을 고르고 날짜(일)를 입력하거나 이전·다음으로 넘기세요.")
 
 col_month, col_input, col_prev, col_next = st.columns([1.15, 1.25, 0.8, 0.8], vertical_alignment="bottom")
