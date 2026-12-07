@@ -8,7 +8,8 @@ data/<YYYY-MM>/lessons.json 과 data/<YYYY-MM>/audio/*.mp3 만 읽는다.
 import html
 import os
 import re
-from datetime import date
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import streamlit as st
 
@@ -16,6 +17,7 @@ import config
 import pdf_export
 
 st.set_page_config(page_title="스타트 잉글리시", page_icon="📘", layout="centered")
+SEOUL = ZoneInfo("Asia/Seoul")
 
 
 # --------------------------------------------------------------------------
@@ -48,7 +50,7 @@ if not months:
 def default_lesson_id(month):
     """그 달을 처음 열 때 보여 줄 회차. 이번 달이면 오늘 이전의 가장 최근 회차."""
     data = get_month(month)
-    today = date.today()
+    today = datetime.now(SEOUL).date()
     if month == today.strftime("%Y-%m"):
         past = [l for l in data["lessons"] if l["day"] <= today.day]
         if past:
